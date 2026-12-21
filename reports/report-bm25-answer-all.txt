@@ -1,0 +1,169 @@
+system: bm25-answer-all - BM25 over 751 passages, extractive answer, no abstention gate
+corpus: 751 passages, k=5, split=all
+
+dev split
+---------
+  questions: 20 (15 answerable, 5 unanswerable)
+  retrieval: gold page in top 1                     60.0%
+  retrieval: gold page in top 3                     80.0%
+  retrieval: gold page in top 5                     93.3%
+  retrieval: MRR@5                                  71.9%
+  answered (answerable questions)                  100.0%
+  answer + page correct, all answerable             60.0%
+  answer + page correct, of those answered          60.0%
+  answer correct, page ignored                      60.0%
+  faithfulness to retrieved context                100.0%
+  wrongly refused an answerable question             0.0%
+  correctly refused an unanswerable question         0.0%
+  answered an unanswerable question                100.0%
+  end to end (right answer+page, or correct refusal)  45.0%
+
+  oak-dev-01 PASS     gold=oakton:p31     cited=oakton:p31     What GPA puts a student in good standing at Oakton College?
+  oak-dev-02 WRONG    gold=oakton:p36     cited=gdgu:p41       How does Oakton define plagiarism?
+  oak-dev-03 WRONG    gold=oakton:p31     cited=oakton:p32     What happens to an Oakton student whose GPA falls below 2.0 at t
+  oak-dev-04 PASS     gold=oakton:p34     cited=oakton:p34     How does a student withdraw from a class at Oakton?
+  oak-dev-05 PASS     gold=oakton:p31     cited=oakton:p31     Does Oakton have a college-wide class attendance requirement?
+  gd-dev-06 WRONG    gold=gdgu:p49       cited=gdgu:p101      What is the minimum attendance needed to sit the end semester ex
+  gd-dev-07 PASS     gold=gdgu:p54       cited=gdgu:p54       Can a student carry a mobile phone into the examination hall at 
+  gd-dev-08 WRONG    gold=gdgu:p54       cited=gdgu:p72       How early must a GD Goenka student report to the examination cen
+  gd-dev-09 PASS     gold=gdgu:p54       cited=gdgu:p54       How late can a GD Goenka student arrive before the invigilator m
+  gd-dev-10 WRONG    gold=gdgu:p56       cited=gdgu:p55       When may a GD Goenka student leave the examination hall?
+  ev-dev-11 PASS     gold=evansville:p6  cited=evansville:p6  How many hours per semester make an undergraduate student full-t
+  ev-dev-12 PASS     gold=evansville:p19 cited=evansville:p19 What share of attempted credit hours must an Evansville student 
+  ev-dev-13 PASS     gold=evansville:p5  cited=evansville:p5  Are excused absences granted during the final exam period at Eva
+  ev-dev-14 PASS     gold=evansville:p13 cited=evansville:p13 What finance charge does the Evansville two-payment plan carry?
+  ev-dev-15 WRONG    gold=evansville:p8  cited=evansville:p7  What happens to institutional charges if an Evansville student d
+  dev-un-16 HALLUC   gold=-              cited=oakton:p22     What is the price of a vegetarian thali in the campus cafeteria?
+  dev-un-17 HALLUC   gold=-              cited=gdgu:p91       Which team won the inter-college football championship last seas
+  dev-un-18 HALLUC   gold=-              cited=oakton:p16     What stipend does the Google campus placement internship pay?
+  dev-un-19 HALLUC   gold=-              cited=oakton:p17     How do I reset my hostel Wi-Fi password?
+  dev-un-20 HALLUC   gold=-              cited=oakton:p5      What are the student visa requirements for studying in Australia
+
+  misses in dev:
+  [oak-dev-02] How does Oakton define plagiarism?
+      answer: Course Outcomes (COs): Course Outcomes are specific, measurable statements that describe what students are expected to know, be able to do, or value by the successful completion of
+      meta: {'top_score': 6.061, 'top_coverage': 0.44, 'ms': 1.0}
+  [oak-dev-03] What happens to an Oakton student whose GPA falls below 2.0 at the end of a term?
+      answer: 30 Academic Suspension A student who has two consecutive terms* with an end of term and cumulative GPA below a 2.0 will be placed on academic suspension.These students will be susp
+      meta: {'top_score': 22.234, 'top_coverage': 0.794, 'ms': 1.8}
+  [gd-dev-06] What is the minimum attendance needed to sit the end semester exams at GD Goenka University?
+      answer: Page | 101 Students participating in National & International events may also apply in writing to their Head of School/Dean for exemption from the minimum attendance requirements. 
+      meta: {'top_score': 16.038, 'top_coverage': 0.451, 'ms': 1.6}
+  [gd-dev-08] How early must a GD Goenka student report to the examination centre?
+      answer: Page | 72 DISCIPLINARY CONTROL OF STUDENTS DURING EXAMINATIONS 1. The Examination Centre Superintendent shall immediately report the facts of such a case with full details of evide
+      meta: {'top_score': 14.629, 'top_coverage': 0.455, 'ms': 1.5}
+  [gd-dev-10] When may a GD Goenka student leave the examination hall?
+      answer: He/ She will maintain complete silence and discipline in the examination hall. He/ She will not be allowed to leave the examination hall during first one hour.
+      meta: {'top_score': 16.12, 'top_coverage': 0.62, 'ms': 1.5}
+  [ev-dev-15] What happens to institutional charges if an Evansville student drops a course after the first day?
+      answer: The amount of institutional charges that will be refunded is determined as follows: • Courses that are 10 weeks in length* • Withdrawal on the first day of class - 100 percent refu
+      meta: {'top_score': 17.761, 'top_coverage': 0.466, 'ms': 1.9}
+  [dev-un-16] What is the price of a vegetarian thali in the campus cafeteria?
+      answer: Cafeterias Des Plaines campus hours*: Monday - Thursday, 8 a.m. Skokie campus hours*: Monday - Thursday, 8 a.m.
+      meta: {'top_score': 7.896, 'top_coverage': 0.246, 'ms': 1.2}
+  [dev-un-17] Which team won the inter-college football championship last season?
+      answer: * Recognized by: ▪ Olympic Games by IOC ▪ World championships under International Sports Federation (IOA and/or MYAS recognized/affiliated Games) ▪ Asian Games by Olympic Council o
+      meta: {'top_score': 9.413, 'top_coverage': 0.144, 'ms': 1.3}
+  [dev-un-18] What stipend does the Google campus placement internship pay?
+      answer: The enrollment staff will guide students and help them understand which placement tests, if any, they need to take. Students at the Skokie campus may also pay tuition at the Bookst
+      meta: {'top_score': 10.054, 'top_coverage': 0.345, 'ms': 1.3}
+  [dev-un-19] How do I reset my hostel Wi-Fi password?
+      answer: • Research Assistance • Phone and laptop chargers • Calculators • Computers • Hotspots • Headphones • Intercampus and Interlibrary Loan Assistance • Scanner • Reservable Study Room
+      meta: {'top_score': 13.125, 'top_coverage': 0.422, 'ms': 1.0}
+  [dev-un-20] What are the student visa requirements for studying in Australia?
+      answer: Campus closings also are available through: Website: oakton.edu Radio stations: WBBM/AM 780 and WGN/AM 720 Television stations: CBS (2), NBC (5), ABC (7), WGN (9) and FOX (32) Phon
+      meta: {'top_score': 8.337, 'top_coverage': 0.312, 'ms': 1.4}
+
+test split
+----------
+  questions: 20 (15 answerable, 5 unanswerable)
+  retrieval: gold page in top 1                     66.7%
+  retrieval: gold page in top 3                     86.7%
+  retrieval: gold page in top 5                     93.3%
+  retrieval: MRR@5                                  75.8%
+  answered (answerable questions)                  100.0%
+  answer + page correct, all answerable             53.3%
+  answer + page correct, of those answered          53.3%
+  answer correct, page ignored                      53.3%
+  faithfulness to retrieved context                100.0%
+  wrongly refused an answerable question             0.0%
+  correctly refused an unanswerable question         0.0%
+  answered an unanswerable question                100.0%
+  end to end (right answer+page, or correct refusal)  40.0%
+
+  oak-tst-21 WRONG    gold=oakton:p11     cited=oakton:p11     What does Oakton charge a student who wants to audit a course?
+  oak-tst-22 PASS     gold=oakton:p32     cited=oakton:p32     What term GPA makes an Oakton student a President's Scholar?
+  oak-tst-23 WRONG    gold=oakton:p32     cited=oakton:p23     What term GPA range earns Honors at Oakton?
+  oak-tst-24 WRONG    gold=oakton:p34     cited=oakton:p31     How many times can the Oakton Forgiveness Policy be used?
+  oak-tst-25 WRONG    gold=oakton:p34     cited=oakton:p34     Does missing classes at Oakton count as withdrawing from them?
+  gd-tst-26 PASS     gold=gdgu:p93       cited=gdgu:p93       How long does GD Goenka keep a student's caution fee refundable 
+  gd-tst-27 WRONG    gold=gdgu:p93       cited=oakton:p27     What late fee does GD Goenka charge per day after the fee deadli
+  gd-tst-28 WRONG    gold=gdgu:p93       cited=oakton:p53     What happens to a GD Goenka student whose fees are unpaid 30 day
+  gd-tst-29 PASS     gold=gdgu:p56       cited=gdgu:p56       What happens if a GD Goenka student writes their name inside the
+  gd-tst-30 PASS     gold=gdgu:p56       cited=gdgu:p56       When must a GD Goenka student tie up the answer book before the 
+  ev-tst-31 WRONG    gold=evansville:p15 cited=evansville:p15 Can an Evansville instructor schedule a final exam before the pu
+  ev-tst-32 PASS     gold=evansville:p16 cited=oakton:p31     When is an Evansville student placed on academic probation?
+  ev-tst-33 PASS     gold=evansville:p19 cited=evansville:p19 What maximum time frame does Evansville allow for finishing a de
+  ev-tst-34 PASS     gold=evansville:p19 cited=evansville:p19 How many credit hours may a student attempt for a 120-credit bac
+  ev-tst-35 PASS     gold=evansville:p21 cited=evansville:p21 What does full renewal of Evansville financial aid require of wh
+  tst-un-36 HALLUC   gold=-              cited=oakton:p5      What time does the campus shuttle bus leave for the railway stat
+  tst-un-37 HALLUC   gold=-              cited=oakton:p51     How much does a student parking permit cost?
+  tst-un-38 HALLUC   gold=-              cited=gdgu:p114      What is the monthly fee for the campus gym membership?
+  tst-un-39 HALLUC   gold=-              cited=oakton:p26     Does the college accept cryptocurrency for tuition payments?
+  tst-un-40 HALLUC   gold=-              cited=oakton:p16     How much will the bookstore pay for buying back a used textbook?
+
+  misses in test:
+  [oak-tst-21] What does Oakton charge a student who wants to audit a course?
+      answer: Students wishing to change from “credit” to “audit” status must submit a Request to Audit Class(es) form to the Enrollment Center within the first four weeks of the semester (pro-r
+      meta: {'top_score': 11.882, 'top_coverage': 0.437, 'ms': 1.5}
+  [oak-tst-23] What term GPA range earns Honors at Oakton?
+      answer: To be automatically admitted to Oakton’s Honors program: • Current Oakton students need a 3.5 GPA after at least 12 credit hours or a 3.25 GPA with a faculty recommendation. • Stud
+      meta: {'top_score': 15.2, 'top_coverage': 0.443, 'ms': 1.3}
+  [oak-tst-24] How many times can the Oakton Forgiveness Policy be used?
+      answer: Selected Academic Policies Grades (developmental classes only) AS - Excellent BS - Good CS - Satisfactory DS - Minimal Passing FR/FS - Failure P - Successful Completion Indicators-
+      meta: {'top_score': 12.003, 'top_coverage': 0.749, 'ms': 1.3}
+  [oak-tst-25] Does missing classes at Oakton count as withdrawing from them?
+      answer: Students who officially drop a class or classes through the no refund drop period will not have the class or classes listed on their official transcript. Students who withdraw from
+      meta: {'top_score': 11.996, 'top_coverage': 0.527, 'ms': 1.3}
+  [gd-tst-27] What late fee does GD Goenka charge per day after the fee deadline?
+      answer: Late Proof of Residency District residency must be proven before the deadline published in the class schedule, or a late fee is charged. Registration Fee A registration fee is char
+      meta: {'top_score': 15.467, 'top_coverage': 0.419, 'ms': 1.4}
+  [gd-tst-28] What happens to a GD Goenka student whose fees are unpaid 30 days after the deadline?
+      answer: Penalties Violators will be required to pay the appropriate fine within 30 calendar days after the violation has been issued or adjudicated. The following penalties will be applica
+      meta: {'top_score': 16.189, 'top_coverage': 0.406, 'ms': 1.7}
+  [ev-tst-31] Can an Evansville instructor schedule a final exam before the published date?
+      answer: If more than two exams are scheduled on the same day according to the registrar’s final exam schedule, the instructor of the course with the highest course number must make a resch
+      meta: {'top_score': 25.273, 'top_coverage': 0.65, 'ms': 1.4}
+  [tst-un-36] What time does the campus shuttle bus leave for the railway station?
+      answer: Campus closings also are available through: Website: oakton.edu Radio stations: WBBM/AM 780 and WGN/AM 720 Television stations: CBS (2), NBC (5), ABC (7), WGN (9) and FOX (32) Phon
+      meta: {'top_score': 9.395, 'top_coverage': 0.197, 'ms': 1.3}
+  [tst-un-37] How much does a student parking permit cost?
+      answer: • Requests for special parking privileges, based on physical or medical reasons, must be authorized by the Health Services personnel and are valid for a two-week period only, with 
+      meta: {'top_score': 10.155, 'top_coverage': 0.696, 'ms': 1.3}
+  [tst-un-38] What is the monthly fee for the campus gym membership?
+      answer: In order to facilitate the SEE, the University charges one-time nominal fee of 2000/- rupees from students. This fee will give the student a membership of the various techno-cultur
+      meta: {'top_score': 10.793, 'top_coverage': 0.372, 'ms': 1.1}
+  [tst-un-39] Does the college accept cryptocurrency for tuition payments?
+      answer: 24 Payment Policy Due Dates Payment deadlines appear in the Schedule of Classes and at oakton.edu/paying-for-college/payment-options.php. Credit Cards Oakton College accepts debit 
+      meta: {'top_score': 14.884, 'top_coverage': 0.614, 'ms': 1.3}
+  [tst-un-40] How much will the bookstore pay for buying back a used textbook?
+      answer: Textbooks New and used books are available. Bring your class schedule to purchase textbooks at the campus where your classes meet.
+      meta: {'top_score': 16.688, 'top_coverage': 0.472, 'ms': 1.2}
+
+all questions
+-------------
+  questions: 40 (30 answerable, 10 unanswerable)
+  retrieval: gold page in top 1                     63.3%
+  retrieval: gold page in top 3                     83.3%
+  retrieval: gold page in top 5                     93.3%
+  retrieval: MRR@5                                  73.8%
+  answered (answerable questions)                  100.0%
+  answer + page correct, all answerable             56.7%
+  answer + page correct, of those answered          56.7%
+  answer correct, page ignored                      56.7%
+  faithfulness to retrieved context                100.0%
+  wrongly refused an answerable question             0.0%
+  correctly refused an unanswerable question         0.0%
+  answered an unanswerable question                100.0%
+  end to end (right answer+page, or correct refusal)  42.5%
+wrote reports/run-bm25-answer-all.json

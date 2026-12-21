@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install test dependency
+        run: pip install pytest
+      - name: Check the eval set against the corpus
+        run: python -m rag_eval verify
+      - name: Unit tests
+        run: python -m pytest -q
+      - name: Run the harness end to end
+        run: python -m rag_eval run --system bm25-extractive --json /tmp/run.json
+      - name: Ablation still runs
+        run: python -m rag_eval compare --systems bm25-extractive bm25-answer-all

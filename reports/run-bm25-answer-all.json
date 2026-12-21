@@ -1,0 +1,2249 @@
+{
+  "system": "bm25-answer-all",
+  "description": "BM25 over 751 passages, extractive answer, no abstention gate",
+  "k": 5,
+  "summaries": {
+    "dev": {
+      "n_total": 20,
+      "n_answerable": 15,
+      "n_unanswerable": 5,
+      "page_hit@1": 0.6,
+      "mrr@1": 0.6,
+      "page_hit@3": 0.8,
+      "mrr@3": 0.6888888888888888,
+      "page_hit@5": 0.9333333333333333,
+      "mrr@5": 0.7188888888888888,
+      "answered_rate": 1.0,
+      "strict_accuracy": 0.6,
+      "strict_accuracy_when_answered": 0.6,
+      "partial_accuracy": 0.6,
+      "faithfulness": 1.0,
+      "false_refusal_rate": 0.0,
+      "correct_refusal_rate": 0.0,
+      "false_answer_rate": 1.0,
+      "end_to_end": 0.45
+    },
+    "test": {
+      "n_total": 20,
+      "n_answerable": 15,
+      "n_unanswerable": 5,
+      "page_hit@1": 0.6666666666666666,
+      "mrr@1": 0.6666666666666666,
+      "page_hit@3": 0.8666666666666667,
+      "mrr@3": 0.7444444444444446,
+      "page_hit@5": 0.9333333333333333,
+      "mrr@5": 0.7577777777777779,
+      "answered_rate": 1.0,
+      "strict_accuracy": 0.5333333333333333,
+      "strict_accuracy_when_answered": 0.5333333333333333,
+      "partial_accuracy": 0.5333333333333333,
+      "faithfulness": 1.0,
+      "false_refusal_rate": 0.0,
+      "correct_refusal_rate": 0.0,
+      "false_answer_rate": 1.0,
+      "end_to_end": 0.4
+    },
+    "all": {
+      "n_total": 40,
+      "n_answerable": 30,
+      "n_unanswerable": 10,
+      "page_hit@1": 0.6333333333333333,
+      "mrr@1": 0.6333333333333333,
+      "page_hit@3": 0.8333333333333334,
+      "mrr@3": 0.7166666666666666,
+      "page_hit@5": 0.9333333333333333,
+      "mrr@5": 0.7383333333333332,
+      "answered_rate": 1.0,
+      "strict_accuracy": 0.5666666666666667,
+      "strict_accuracy_when_answered": 0.5666666666666667,
+      "partial_accuracy": 0.5666666666666667,
+      "faithfulness": 1.0,
+      "false_refusal_rate": 0.0,
+      "correct_refusal_rate": 0.0,
+      "false_answer_rate": 1.0,
+      "end_to_end": 0.425
+    }
+  },
+  "records": [
+    {
+      "item_id": "oak-dev-01",
+      "split": "dev",
+      "answerable": true,
+      "question": "What GPA puts a student in good standing at Oakton College?",
+      "doc": "oakton",
+      "gold_page": 31,
+      "answer": "Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          6
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          18
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          6
+        ],
+        [
+          "evansville",
+          15
+        ]
+      ],
+      "context": "The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation. Students in this category will be limited in one or more of the following ways: the number of hours for which they may enroll; specific courses for which they may enroll; and/or enrollment only after meeting with an academic advisor. The recommended load limits: Up to 1.99 GPA: 16 hours maximum 2.0 to 2.99 GPA: 18 hours maximum 3.0 to 4.00 GPA: 20 hours maximum Fall/spring Overload: Students in good standing wishing to take 21 hours or more or students on academic probation wishing to exceed 18 hours must petition the academic deans of their majors for approval and have the support of their academic advisors in doing so. Cumulative grade point averages required for good standing: Hours of Credit GPA Less than 30 1.6 30 to 59.9 1.9 Progress Toward Degree All students enrolled for credit are expected to make regular and satisfactory progress toward completion of a degree in a reasonable time. Students using financial aid are required to meet the standards for academic progress. All students must maintain scholastic averages that place them at or above good academic standing (see above). Full-time students (i.e., any student enrolled in 12 or more hours in one semester) are expected to accumulate an average of 12 hours of credit for each semester (fall/spring) enrolled.",
+      "answer_key": [
+        "2.0"
+      ],
+      "meta": {
+        "top_score": 15.896,
+        "top_coverage": 0.525,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "oak-dev-02",
+      "split": "dev",
+      "answerable": true,
+      "question": "How does Oakton define plagiarism?",
+      "doc": "oakton",
+      "gold_page": 36,
+      "answer": "Course Outcomes (COs): Course Outcomes are specific, measurable statements that describe what students are expected to know, be able to do, or value by the successful completion of a single course. They define the essential knowledge, skills, and attitudes students should acquire during that particular learning experience.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          41
+        ],
+        [
+          "gdgu",
+          52
+        ],
+        [
+          "oakton",
+          42
+        ],
+        [
+          "oakton",
+          36
+        ],
+        [
+          "oakton",
+          36
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          41
+        ],
+        [
+          "gdgu",
+          52
+        ],
+        [
+          "oakton",
+          42
+        ]
+      ],
+      "context": "Course Outcomes (COs): Course Outcomes are specific, measurable statements that describe what students are expected to know, be able to do, or value by the successful completion of a single course. They define the essential knowledge, skills, and attitudes students should acquire during that particular learning experience. In consistent with POs/PSOs the Course Outcomes (COs) of a particular course are formulated. The curriculum for Undergraduate and Postgraduate programs includes Page | 52 Attainment of Course Outcomes- CO Attainment and Quality Loop Define Course Outcomes (COs) Design Assessment Pattern (Formative + Summative) Course Delivery and Assessments Calculate CO Attainment PO Attainment Calculation Identify Attainment Gaps (If any) Plan Corrective Actions: \u2192 Revise COs \u2192 Redesign Assessments \u2192 Enhance TLMs \u2192 Faculty Development Implement Improvements in Next Academic Cycle Reassess in Next Cycle (Continuous Loop) CO-PO/PSO Mapping The term \u201cjudicial body\u201d means any person or persons, (such as a conduct officer or hearing panel) authorized by the vice president for Student Affairs to determine whether a student has violated the Student and/or Academic Code and to recommend imposition of any applicable sanctions. The term \u201cwill\u201d is used in the imperative sense. The term \u201cmay\u201d is used in the permissive sense. The vice president for Student Affairs is that person designated by the College president to be responsible for the administration of the Student and Academic Codes of Conduct. The terms \u201ccheating\u201d and \u201cplagiarism\u201d are described in Policy 5102, Student Academic Integrity.",
+      "answer_key": [
+        "work of another"
+      ],
+      "meta": {
+        "top_score": 6.061,
+        "top_coverage": 0.44,
+        "ms": 1.0
+      }
+    },
+    {
+      "item_id": "oak-dev-03",
+      "split": "dev",
+      "answerable": true,
+      "question": "What happens to an Oakton student whose GPA falls below 2.0 at the end of a term?",
+      "doc": "oakton",
+      "gold_page": 31,
+      "answer": "30 Academic Suspension A student who has two consecutive terms* with an end of term and cumulative GPA below a 2.0 will be placed on academic suspension.These students will be suspended from the College for one full term (fall, spring or summer). Before the term students are eligible to return from suspension, they will receive communication from academicstatus@ oakton.edu with detailed instructions for re-enrollment, including scheduling a required meeting with an academic advisor.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          31
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "context": "30 Academic Suspension A student who has two consecutive terms* with an end of term and cumulative GPA below a 2.0 will be placed on academic suspension.These students will be suspended from the College for one full term (fall, spring or summer). Before the term students are eligible to return from suspension, they will receive communication from academicstatus@ oakton.edu with detailed instructions for re-enrollment, including scheduling a required meeting with an academic advisor. Students re-enrolling after serving their suspension may also have limits on the number of credit hours or specific courses in which they may enroll. The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation. Students in this category will be limited in one or more of the following ways: the number of hours for which they may enroll; specific courses for which they may enroll; and/or enrollment only after meeting with an academic advisor. Qualitative Standards (GPA) Undergraduate students admitted to UE as freshmen must have earned a minimum cumulative GPA of 2.0 by the end of their second academic year (fourth regular semester) and each semester thereafter. Before the end of the fourth semester, these students must have the minimum cumulative GPA as shown below: Credit Hours Earned GPA Fewer than 30 1.6 30-59.99 1.9 All other students must maintain a minimum cumulative GPA of 2.0 at the end of each semester. Maximum Time Frame for Eligibility Federal Aid Standards Federal regulations govern the maximum length of time a student may receive federal aid.",
+      "answer_key": [
+        "academic probation"
+      ],
+      "meta": {
+        "top_score": 22.234,
+        "top_coverage": 0.794,
+        "ms": 1.8
+      }
+    },
+    {
+      "item_id": "oak-dev-04",
+      "split": "dev",
+      "answerable": true,
+      "question": "How does a student withdraw from a class at Oakton?",
+      "doc": "oakton",
+      "gold_page": 34,
+      "answer": "Withdrawal from Classes The student is responsible for notifying the College when dropping or withdrawing from a class or classes. A student can withdraw through myOakton or in person at the Enrollment Center.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          7
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ]
+      ],
+      "context": "If this new GPA is 2.0 or above, and the student has met all other degree requirements, the student will be eligible for graduation. An indicator of \u201cFZ\u201d will be placed on the official transcript indicating that an \u201cF\u201d grade has been forgiven. Withdrawal from Classes The student is responsible for notifying the College when dropping or withdrawing from a class or classes. A student can withdraw through myOakton or in person at the Enrollment Center. Failure to attend class or to pay tuition and fees does not constitute withdrawal. Failure to drop a course within the refund period will result in tuition and fees being due in full. An \u201cN\u201d indicator may be assigned at mid-term by the instructor to a student who registers for a class or classes, but then fails to attend or attends only for a few days or weeks, but does not formally withdraw. The \u201cN\u201d is an indicator used to determine if state apportionment can be claimed. The vice president for Student Affairs may withdraw a student at any time as a result of disciplinary action. In addition, the vice president or administrative designee may permit a student to withdraw at any time during the term by petition under special circumstances, e.g., medical emergencies. Students who officially drop a class or classes through the no refund drop period will not have the class or classes listed on their official transcript. Students who withdraw from a class after the no refund drop period ends, and within the withdrawal deadline, will have the class or classes, listed on their official transcript with a grade of \u201cW.\u201d See the Class Schedule and student\u2019s concise student schedule in myOakton for specific refund, drop and withdrawal dates. The \u201cW\u201d indicator will appear on the official transcript, but will not be counted in the calculation of the grade point average or in determining academic status.",
+      "answer_key": [
+        "myoakton"
+      ],
+      "meta": {
+        "top_score": 8.454,
+        "top_coverage": 0.801,
+        "ms": 1.4
+      }
+    },
+    {
+      "item_id": "oak-dev-05",
+      "split": "dev",
+      "answerable": true,
+      "question": "Does Oakton have a college-wide class attendance requirement?",
+      "doc": "oakton",
+      "gold_page": 31,
+      "answer": "29 Attendance Policy Oakton does not set College-wide requirements on class attendance. Individual instructors; however, may stipulate class attendance requirements consistent with the objectives of their courses.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          4
+        ],
+        [
+          "oakton",
+          5
+        ],
+        [
+          "gdgu",
+          49
+        ],
+        [
+          "oakton",
+          34
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          4
+        ],
+        [
+          "oakton",
+          5
+        ]
+      ],
+      "context": "29 Attendance Policy Oakton does not set College-wide requirements on class attendance. Individual instructors; however, may stipulate class attendance requirements consistent with the objectives of their courses. Students are responsible for meeting the requirements of courses, including those governing attendance. Students who are not in attendance for a course may be dropped by the instructor at the end of the first week of the class or at the midterm. Grade Reporting System Faculty members are responsible, in accordance with course requirements, and through a fair, professional application of reasonable academic standards, for determining and reporting grades (or indicators) for students enrolled in credit courses at Oakton. Class Attendance The University expects regular class attendance by all students and places the responsibility to fulfill this expectation on the student. Students are considered sufficiently mature to appreciate the necessity of regular and punctual attendance, to accept this personal responsibility, and to accept the consequences of failure to attend. An instructor or academic unit may make attendance mandatory in particular courses. Each instructor is expected to maintain an attendance policy in keeping with the nature of the course and may consider it in evaluating performance in their courses. Such student shall be provided with an opportunity to make up the missed examination, study or work requirement on a particular day; provided that the student notifies the faculty member or instructor well in advance of any anticipated absence or a pending conflict between a scheduled class and the religious observance, and provided that the make-up examination, study or work does not create an unreasonable burden upon the College. No fees of any kind shall be charged by Oakton College for making available to the student such an opportunity. No adverse or prejudicial effects shall result to any student availing themselves of the provisions of this paragraph.",
+      "answer_key": [
+        "does not set"
+      ],
+      "meta": {
+        "top_score": 21.831,
+        "top_coverage": 1.0,
+        "ms": 1.4
+      }
+    },
+    {
+      "item_id": "gd-dev-06",
+      "split": "dev",
+      "answerable": true,
+      "question": "What is the minimum attendance needed to sit the end semester exams at GD Goenka University?",
+      "doc": "gdgu",
+      "gold_page": 49,
+      "answer": "Page | 101 Students participating in National & International events may also apply in writing to their Head of School/Dean for exemption from the minimum attendance requirements. PROCTORIAL BOARD The Proctorial Board is an important body at GD Goenka University.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          101
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          48
+        ],
+        [
+          "gdgu",
+          36
+        ],
+        [
+          "gdgu",
+          57
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          101
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          48
+        ]
+      ],
+      "context": "Page | 101 Students participating in National & International events may also apply in writing to their Head of School/Dean for exemption from the minimum attendance requirements. PROCTORIAL BOARD The Proctorial Board is an important body at GD Goenka University. The major function and responsibility of the said Board is to maintain discipline, ensuring a safe and respectful campus, and upholding institutional rules and regulations. GD Goenka University is established under the Haryana Private University Act 2006, received the approval of Haryana Legislature vide Amendment Act #36 of 2013 and consent of the Honorable Governor of Haryana on 11th April 2013, which was published in the Gazette notification vide Leg. No.10/2013, dated 3rd May 2013. GD Goenka University Aims: \u2022 To impart undergraduate, postgraduate and doctoral education in identified areas of higher education. \u2022 To undertake research programmes with an industrial interface. \u2022 To integrate its growth with the global needs and expectations of the major stakeholders through teaching, research, exchange & collaborative programmes with foreign, Indian Universities/ Institutions and MNCs. Students who are detained from appearing in the End\u2013semester examinations due to a shortage of attendance in a prerequisite course will not be permitted to register for the next level course. Exceptions to this rule can only be with the approval of the Vice Chancellor of the University. In case, a prerequisite course is not offered during the following semester, the option of passing the course may be exercised using the independent study followed by proficiency exam option. The student will have to pay for registering for the independent study option.",
+      "answer_key": [
+        "75"
+      ],
+      "meta": {
+        "top_score": 16.038,
+        "top_coverage": 0.451,
+        "ms": 1.6
+      }
+    },
+    {
+      "item_id": "gd-dev-07",
+      "split": "dev",
+      "answerable": true,
+      "question": "Can a student carry a mobile phone into the examination hall at GD Goenka?",
+      "doc": "gdgu",
+      "gold_page": 54,
+      "answer": "He/ She is not permitted to carry mobile phone/pager/lap/palm top computers or any other electronic device. If found, the item will be confiscated in addition to the disciplinary action.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          111
+        ],
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          73
+        ],
+        [
+          "gdgu",
+          6
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          111
+        ],
+        [
+          "gdgu",
+          54
+        ]
+      ],
+      "context": "He/ She is not permitted to carry mobile phone/pager/lap/palm top computers or any other electronic device. If found, the item will be confiscated in addition to the disciplinary action. Use of scientific or ordinary calculator as applicable is permitted if recommended in the question paper. Page | 111 GENERAL GUIDELINES ON ERP - WEB & MOBILE APPLICATION GD Goenka University uses ERP - web and mobile application for complete student lifecycle management. Students can easily keep track of their academics and extracurriculars, and quickly reach out to any stakeholder of the university using the application. This will enhance students' campus life and ensure a special and memorable experience for them. ERP provides the following services on their web and mobile applications. Web & Mobile Login: This is a prerequisite step for all the students of the university. He/ She is allowed to carry with him only pen, pencil, eraser, sharpener, foot rule, scale and other instruments (wherever the use of the same is permitted during the Examination) in the examination hall. Exchange of such items, question papers and answer books is strictly forbidden. He/ She will not carry any textual material, printed or written, bits of papers or any other material except the Admit Card/University Identity Card inside the Examination Hall. The Invigilator, Observer, University Representative may conduct search in person, if required. He/ She must ensure that no incriminating material is kept in and around his/her desk in the examination hall.",
+      "answer_key": [
+        "mobile phone"
+      ],
+      "meta": {
+        "top_score": 16.858,
+        "top_coverage": 0.502,
+        "ms": 1.5
+      }
+    },
+    {
+      "item_id": "gd-dev-08",
+      "split": "dev",
+      "answerable": true,
+      "question": "How early must a GD Goenka student report to the examination centre?",
+      "doc": "gdgu",
+      "gold_page": 54,
+      "answer": "Page | 72 DISCIPLINARY CONTROL OF STUDENTS DURING EXAMINATIONS 1. The Examination Centre Superintendent shall immediately report the facts of such a case with full details of evidence to the Controller of Examinations who will refer the matter to the Examination Discipline Committee.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          72
+        ],
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          70
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          72
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          72
+        ],
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          70
+        ]
+      ],
+      "context": "Page | 72 DISCIPLINARY CONTROL OF STUDENTS DURING EXAMINATIONS 1. During examinations, the candidates shall be under the disciplinary control of the Examination Centre Superintendent who will issue necessary instructions. If a candidate disobeys instructions or misbehaves with any member of the supervisory staff or University Observer or representative or the invigilators at the Centre, s/he may be expelled from the examination for that session. The Examination Centre Superintendent shall immediately report the facts of such a case with full details of evidence to the Controller of Examinations who will refer the matter to the Examination Discipline Committee. Page | 54 GENERAL INSTRUCTIONS FOR STUDENTS RELATING TO EXAMINATIONS Note: Please read the following instructions carefully and comply with them during the conduct of examinations. During the course of conduct of examinations, the student will be under disciplinary control of the Examination Centre Superintendent and the Invigilator. Therefore, s/he will follow their directions. He/ She should report to the Examination Centre at least 15 minutes before the scheduled time of commencement of the examination and occupy the seat allotted to him/her in the examination hall. The Examination results published in ERP is only for the immediate information to the examinees and does not constitute to be a Legal Document. While all efforts have been made to make the Information available on this ERP as authentic as possible. The University is not responsible for any Inadvertent Error that may have crept in the Examination Results being published in this portal. In case of inaccuracy/defect/mistake detected in the Examination Results/Grade Card/Consolidated Academic Transcript, the University will be fully empowered to correct the same at any point of time. Any discrepancy related to examination results may be reported at \u201cExamination Department\u201d of GD Goenka University.",
+      "answer_key": [
+        "15 minutes"
+      ],
+      "meta": {
+        "top_score": 14.629,
+        "top_coverage": 0.455,
+        "ms": 1.5
+      }
+    },
+    {
+      "item_id": "gd-dev-09",
+      "split": "dev",
+      "answerable": true,
+      "question": "How late can a GD Goenka student arrive before the invigilator may refuse admission to the exam hall?",
+      "doc": "gdgu",
+      "gold_page": 54,
+      "answer": "In extreme emergency and on merits of each individual case, the Invigilator may permit his/her admission to the examination hall if s/he is late up to a maximum of 30 minutes. No compensation or extra time will be given to him/her for his/her late coming.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          91
+        ],
+        [
+          "gdgu",
+          6
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          54
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          54
+        ]
+      ],
+      "context": "In extreme emergency and on merits of each individual case, the Invigilator may permit his/her admission to the examination hall if s/he is late up to a maximum of 30 minutes. No compensation or extra time will be given to him/her for his/her late coming. He/ She should be in possession of University Identity Card and Examination Admit Card. S/he will show his/her Examination Admit Card issued by the University/Institution to the Invigilator or any other authorized Officer of the University. Impersonation or impersonated by somebody in the examination is an offence. He/ She will maintain complete silence and discipline in the examination hall. If s/he wants to have any clarification, s/he should not discuss with other students taking the examination. Instead, put his/her queries directly to the Invigilator on duty. He/ She will not be allowed to leave the examination hall during first one hour. Thereafter, s/he can be permitted to leave his/her seat (only once) with permission of the Invigilator for not more than five minutes. If s/he keeps himself out of the examination hall for more than five minutes, s/he will not be allowed to write his/her examination further and disciplinary case will be instituted against him/her. Page | 54 GENERAL INSTRUCTIONS FOR STUDENTS RELATING TO EXAMINATIONS Note: Please read the following instructions carefully and comply with them during the conduct of examinations. During the course of conduct of examinations, the student will be under disciplinary control of the Examination Centre Superintendent and the Invigilator. Therefore, s/he will follow their directions. He/ She should report to the Examination Centre at least 15 minutes before the scheduled time of commencement of the examination and occupy the seat allotted to him/her in the examination hall.",
+      "answer_key": [
+        "30 minutes"
+      ],
+      "meta": {
+        "top_score": 18.786,
+        "top_coverage": 0.37,
+        "ms": 1.8
+      }
+    },
+    {
+      "item_id": "gd-dev-10",
+      "split": "dev",
+      "answerable": true,
+      "question": "When may a GD Goenka student leave the examination hall?",
+      "doc": "gdgu",
+      "gold_page": 56,
+      "answer": "He/ She will maintain complete silence and discipline in the examination hall. He/ She will not be allowed to leave the examination hall during first one hour.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          73
+        ],
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          70
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          73
+        ],
+        [
+          "gdgu",
+          56
+        ]
+      ],
+      "context": "He/ She will maintain complete silence and discipline in the examination hall. If s/he wants to have any clarification, s/he should not discuss with other students taking the examination. Instead, put his/her queries directly to the Invigilator on duty. He/ She will not be allowed to leave the examination hall during first one hour. Thereafter, s/he can be permitted to leave his/her seat (only once) with permission of the Invigilator for not more than five minutes. If s/he keeps himself out of the examination hall for more than five minutes, s/he will not be allowed to write his/her examination further and disciplinary case will be instituted against him/her. Page | 73 (d) Disturbing or disrupting or instigating others to disturb/disrupt the examination. (e) Instigating others to leave the examination room. (f) Carrying any weapons into the examination centre. Acts of Unfair Means: The following shall be deemed to be the act of unfair means: (a) Talking to another candidate or any person, inside or outside the examination hall, during the examination without the permission of a member of the supervisory staff. He/ She should not ask for continuation sheet until all the pages in the main answer book are exhausted. He/ She will not be permitted to leave the examination hall before half the time allotted to the question paper is over and without handing over the answer book to the Invigilator. He/ She should not write his/her name or put any identification mark or special marks inside his answer book/continuation sheets. If s/he does so, it will be considered as unfair means. He/ She will not be allowed to take eatables/refreshments into the examination rooms during the examination hours.",
+      "answer_key": [
+        "half the time"
+      ],
+      "meta": {
+        "top_score": 16.12,
+        "top_coverage": 0.62,
+        "ms": 1.5
+      }
+    },
+    {
+      "item_id": "ev-dev-11",
+      "split": "dev",
+      "answerable": true,
+      "question": "How many hours per semester make an undergraduate student full-time at the University of Evansville?",
+      "doc": "evansville",
+      "gold_page": 6,
+      "answer": "Return to Table of Contents Academic and Financial 6 The normal load for a full-time undergraduate student is 12 to 18 hours per semester. If a student elects to carry more than 18 hours, in consultation with their academic advisor, the grade point average (GPA) should be a guide in determining the maximum number of hours to be attempted (exclusive of music ensembles and exercise and sport science activity courses).",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          6
+        ],
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "oakton",
+          25
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          6
+        ],
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ]
+      ],
+      "context": "Return to Table of Contents Academic and Financial 6 The normal load for a full-time undergraduate student is 12 to 18 hours per semester. If a student elects to carry more than 18 hours, in consultation with their academic advisor, the grade point average (GPA) should be a guide in determining the maximum number of hours to be attempted (exclusive of music ensembles and exercise and sport science activity courses). The grade of a student may not be lowered in any class due to excused absences. Faculty members are expected to make reasonable arrangements for students to complete missed work without a late penalty; students are responsible to make up the work. Change of Address Students who change their permanent (home) or local (school) address must update their address on Self- Service. The University will automatically update addresses pertaining to residence hall or village residents. Students who have changes to their billing address should contact the Office of Student Financial Services. Academic Load Full-time: A student enrolled in 12 or more hours per semester. Cumulative grade point averages required for good standing: Hours of Credit GPA Less than 30 1.6 30 to 59.9 1.9 Progress Toward Degree All students enrolled for credit are expected to make regular and satisfactory progress toward completion of a degree in a reasonable time. Students using financial aid are required to meet the standards for academic progress. All students must maintain scholastic averages that place them at or above good academic standing (see above). Full-time students (i.e., any student enrolled in 12 or more hours in one semester) are expected to accumulate an average of 12 hours of credit for each semester (fall/spring) enrolled.",
+      "answer_key": [
+        "12 to 18"
+      ],
+      "meta": {
+        "top_score": 17.018,
+        "top_coverage": 0.623,
+        "ms": 1.8
+      }
+    },
+    {
+      "item_id": "ev-dev-12",
+      "split": "dev",
+      "answerable": true,
+      "question": "What share of attempted credit hours must an Evansville student complete to keep financial aid?",
+      "doc": "evansville",
+      "gold_page": 19,
+      "answer": "Return to Table of Contents Academic and Financial 19 Quantitative Standards (pace of progression) Students must successfully complete a minimum of 67 percent of all credit hours attempted. After grades are posted each semester, a student\u2019s cumulative credit hours successfully completed (earned) will be divided by the cumulative credit hours attempted to determine the completion rate.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "context": "Return to Table of Contents Academic and Financial 19 Quantitative Standards (pace of progression) Students must successfully complete a minimum of 67 percent of all credit hours attempted. After grades are posted each semester, a student\u2019s cumulative credit hours successfully completed (earned) will be divided by the cumulative credit hours attempted to determine the completion rate. Completed (earned) Credits. Successfully completed credits include grades of A, B, C, or D (including plus or minus) and credits taken pass/fail, in which a P was earned. Unsuccessful grades consist of F, W, I, classes taken for audit, or any other grade that does not result in completed credits. However, students may only repeat a class one time in which they have received a passing grade. After one allowable time, the student cannot use federal assistance for future repeats. Cumulative GPA requirements are the same as for full-time students. The number of semesters required to complete the program will depend on the hours registered. Students must successfully complete the majority of the credit hours attempted each semester and maintain a 67 percent cumulative completion rate. Officially accepted credits that apply to the degree program will count toward both credit hours attempted and credit hours earned. Transfer credits that apply to a student\u2019s UE degree are included in both the credits attempted and the credits earned when calculating the completion percentage. Credits received for remedial courses or for courses that are not applicable to the student\u2019s UE degree are not included in either credits attempted or earned. Courses that are retaken to improve a grade are counted in attempted hours each time the course is taken, but only once toward the credit hours earned in the completion rate. Students may retake a class for which they have previously received a grade of F as many times as it takes to successfully complete the class.",
+      "answer_key": [
+        "67 percent"
+      ],
+      "meta": {
+        "top_score": 17.496,
+        "top_coverage": 0.458,
+        "ms": 1.8
+      }
+    },
+    {
+      "item_id": "ev-dev-13",
+      "split": "dev",
+      "answerable": true,
+      "question": "Are excused absences granted during the final exam period at Evansville?",
+      "doc": "evansville",
+      "gold_page": 5,
+      "answer": "Requests During Final Exams: \u25fc Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the dean of students will consult with the executive vice president for academic affairs regarding the request.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          4
+        ],
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          5
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          4
+        ]
+      ],
+      "context": "Return to Table of Contents Academic and Financial 5 conferences and programs may also be granted at the request of faculty and advisors by the Office of Academic Affairs. Requests During Final Exams: \u25fc Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the dean of students will consult with the executive vice president for academic affairs regarding the request. With respect to class attendance, the following principles apply: \u25fc Only the instructor may excuse a student from a class or lab to attend commitments such as music or theatre rehearsal, etc. Return to Table of Contents Academic and Financial 15 Final Examinations The final examination period is specified in a schedule published by the registrar. No final examinations may be administered prior to the dates published without prior approval of the department chair and/or academic dean and the executive vice president for academic affairs. Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the Dean of students will consult with the executive vice president for academic affairs regarding the request. \u25fc Non-academic events and programs: Official excused absences for official University of Evansville events and programs that are non-academic may be granted at the request of faculty, administrators, and staff by the Dean of Students Office. \u25fc Academic conferences and programs: Official excused absences for students attending official academic",
+      "answer_key": [
+        "not granted"
+      ],
+      "meta": {
+        "top_score": 30.764,
+        "top_coverage": 0.851,
+        "ms": 1.4
+      }
+    },
+    {
+      "item_id": "ev-dev-14",
+      "split": "dev",
+      "answerable": true,
+      "question": "What finance charge does the Evansville two-payment plan carry?",
+      "doc": "evansville",
+      "gold_page": 13,
+      "answer": "As a general rule, payment may be made in full or under a two-payment plan. The two-payment plan carries a 1.5 percent-per-month finance charge calculated on the month-end outstanding balance.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          13
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "evansville",
+          9
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "evansville",
+          12
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          13
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "evansville",
+          9
+        ]
+      ],
+      "context": "Return to Table of Contents Academic and Financial 13 Payment Policy A schedule is published annually listing registration, billing, and payment dates. As a general rule, payment may be made in full or under a two-payment plan. The two-payment plan carries a 1.5 percent-per-month finance charge calculated on the month-end outstanding balance. (Copies are available upon request.) Responsibility of Charges Students are responsible for all institutional charges. If any payment is not made when due, the entire balance, including accrued interest, shall, at the discretion of the University of Evansville, become due and payable on demand. EZ Pay Tuition Payment Plan To help students meet their educational expenses, Oakton offers a tuition payment plan. This is not a loan; there is no credit check, no interest or finance charges, and no debt is accrued. The cost for this convenient payment plan is a nonrefundable fee of $25 per semester. Tuition and fees can be paid in any of the following ways: \u2022 Automated bank payment (ACH): payments are electronically deducted from a checking or savings account. \u2022 Credit card/debit cards (Visa, MasterCard and Discover accepted). For details and to enroll, visit myOakton. All financial aid recipients must enroll in the Financial Aid EZ Pay payment plan. Student debt, resulting from the tuition assistance program refund calculation outlined above, will be eligible for a 12-month equal installment payment plan to satisfy the adjusted balance. Chapter 31 and 33- Post/911 GI Bill\u00ae Benefits: The University of Evansville will permit any covered individual to attend and participate in the course of education during the period beginning on the date on which the individual provides to the educational institution a certificate of eligibility for the entitlement to educational assistance.",
+      "answer_key": [
+        "1.5 percent"
+      ],
+      "meta": {
+        "top_score": 30.692,
+        "top_coverage": 1.0,
+        "ms": 1.2
+      }
+    },
+    {
+      "item_id": "ev-dev-15",
+      "split": "dev",
+      "answerable": true,
+      "question": "What happens to institutional charges if an Evansville student drops a course after the first day?",
+      "doc": "evansville",
+      "gold_page": 8,
+      "answer": "The amount of institutional charges that will be refunded is determined as follows: \u2022 Courses that are 10 weeks in length* \u2022 Withdrawal on the first day of class - 100 percent refund. \u2022 Withdrawal after day one, during the first week of class - 90 percent refund.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          8
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          7
+        ],
+        [
+          "evansville",
+          7
+        ]
+      ],
+      "context": "The amount of institutional charges that will be refunded is determined as follows: \u2022 Courses that are 10 weeks in length* \u2022 Withdrawal on the first day of class - 100 percent refund. \u2022 Withdrawal after day one, during the first week of class - 90 percent refund. \u2022 Withdrawal during the second week of class - 75 percent refund. \u2022 Withdrawal during the third week of class - 50 percent refund. \u2022 Withdrawal during the fourth week of class - 25 percent refund. \u2022 After four weeks, there are no refunds for the above listed institutional charges. \u2022 Withdrawal after day one, during the first week of class - 75 percent refund. \u2022 Withdrawal during the second week of class - 50 percent refund. \u2022 After two weeks, there are no refunds for the above listed institutional charges. \u2022 Courses that are two, three, or four weeks in length \u2022 Withdrawal during the first day - 75 percent refund. Institutional Charges and Financial Aid Refund Policy Institutional Charges: Tuition, on campus housing and meal plan, and the following fees: activity, registration, services, purple pack, applied music, and any mandatory course related fees (course related fees and purple pack are non-refundable after the first week). Non-Institutional Charges: All other fees and costs (special fees, books, insurance fees, off-campus living expenses, transportation expenses, and the like). For students enrolled in full fall/spring semester length courses, all institutional financial aid will be refunded according to the institutional charges refund schedule shown below.",
+      "answer_key": [
+        "no refunds"
+      ],
+      "meta": {
+        "top_score": 17.761,
+        "top_coverage": 0.466,
+        "ms": 1.9
+      }
+    },
+    {
+      "item_id": "dev-un-16",
+      "split": "dev",
+      "answerable": false,
+      "question": "What is the price of a vegetarian thali in the campus cafeteria?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "Cafeterias Des Plaines campus hours*: Monday - Thursday, 8 a.m. Skokie campus hours*: Monday - Thursday, 8 a.m.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          22
+        ],
+        [
+          "oakton",
+          52
+        ],
+        [
+          "oakton",
+          3
+        ],
+        [
+          "gdgu",
+          112
+        ],
+        [
+          "oakton",
+          17
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          22
+        ],
+        [
+          "oakton",
+          52
+        ],
+        [
+          "oakton",
+          3
+        ]
+      ],
+      "context": "Cafeterias Des Plaines campus hours*: Monday - Thursday, 8 a.m. - 6:30 p.m.; Friday, 7:30 a.m. Closed on Saturday and Sunday. Skokie campus hours*: Monday - Thursday, 8 a.m. - 2 p.m., when regular classes are in session. Closed on Friday, Saturday and Sunday. *Hours are subject to change. Food service at both campuses offers hot entrees, grilled items, salads, soups, sandwiches, beverages, ice cream and more. Student Lounges Student lounges are ideal locations to study, take a break or chat with friends. These lounges, located around campus, usually include couches, chairs and tables, and vending machines. The decision made by the majority of this body will be considered final. Beverage Consumption Policy Consumption of beverages shall be limited to the cafeteria, offices, lounges, and areas adjacent to vending machines. Smoke-Free Campus Policy Effective July 1, 2015, the College will comply with the Smoke Free Campus Act (110 ILCS 64) that prohibits smoking on College property, including in all indoor and outdoor space and in all College-owned vehicles. Definition: \u201cSmoking\u201d means the lighting or burning of any type of cigar, cigarette, electronic cigarette, pipe or any other smoking equipment, whether filled with tobacco or any other type of material. 19 Services and Tutoring Lab Usage Police and Emergency Management........................ 20 Cafeteria ......................................................................... 20 Student Lounges........................................................... 20 Student Life Lounge at Skokie Special Programs Honors at Oakton ......................................................... 21 TRIO Student Support Services ................................. 21 Web Services of myOakton ............................. 22 Announcements Alert!Oakton Degree Audit Personal Information Student Services Selected Admission and Enrollment Policies and Procedures Residency Policy ........................................................... 23 Student Classification Policy ...................................... 23 Payment Policy ............................................................. 24 Tuition Policy ................................................................. 24 Exemptions .................................................................... 24 Career/Joint Agreement ............................................. 25 Fees ................................................................................. 25 Refund Policy ................................................................ 26 Enrollment Restrictions ............................................... 26 Military Service Policy .................................................. 26 The Gramm-Leach-Bliley Act ......................................",
+      "answer_key": [],
+      "meta": {
+        "top_score": 7.896,
+        "top_coverage": 0.246,
+        "ms": 1.2
+      }
+    },
+    {
+      "item_id": "dev-un-17",
+      "split": "dev",
+      "answerable": false,
+      "question": "Which team won the inter-college football championship last season?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "* Recognized by: \u25aa Olympic Games by IOC \u25aa World championships under International Sports Federation (IOA and/or MYAS recognized/affiliated Games) \u25aa Asian Games by Olympic Council of Asia \u25aa Asian Championship organized by International Federation of the concerned game (recognized/affiliated by MYAS and /or IOA)",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          91
+        ],
+        [
+          "gdgu",
+          84
+        ],
+        [
+          "oakton",
+          49
+        ],
+        [
+          "oakton",
+          4
+        ],
+        [
+          "oakton",
+          43
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          91
+        ],
+        [
+          "gdgu",
+          84
+        ],
+        [
+          "oakton",
+          49
+        ]
+      ],
+      "context": "* Recognized by: \u25aa Olympic Games by IOC \u25aa World championships under International Sports Federation (IOA and/or MYAS recognized/affiliated Games) \u25aa Asian Games by Olympic Council of Asia \u25aa Asian Championship organized by International Federation of the concerned game (recognized/affiliated by MYAS and /or IOA) The sportsperson who has represented the country in Olympics games, Paralympic Games, Common Wealth Games, World Championships under International Sports Federation / International Olympic Committee, Asian Games/ Asian Championships (all recognized under Indian Olympic Association/ Ministry of Youth Affairs and Sports/ Affiliated games)* will get the spots scholarship. ATTENDANCE DECISION After completing an evaluation, one or more conferences will be convened for the purpose of determining whether the student may attend the College. The vice president will appoint a multi-disciplinary team consisting of appropriate College employees, a physician, public health personnel, the College\u2019s legal counsel, and other consultants as necessary. The College president will not serve on the multi-disciplinary team. Recommendations concerning the student\u2019s attendance will be made at these multi-disciplinary conferences by the vice president or designee, and will be made on a case-by-case basis.",
+      "answer_key": [],
+      "meta": {
+        "top_score": 9.413,
+        "top_coverage": 0.144,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "dev-un-18",
+      "split": "dev",
+      "answerable": false,
+      "question": "What stipend does the Google campus placement internship pay?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "The enrollment staff will guide students and help them understand which placement tests, if any, they need to take. Students at the Skokie campus may also pay tuition at the Bookstore.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          16
+        ],
+        [
+          "gdgu",
+          99
+        ],
+        [
+          "oakton",
+          19
+        ],
+        [
+          "oakton",
+          16
+        ],
+        [
+          "gdgu",
+          112
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          16
+        ],
+        [
+          "gdgu",
+          99
+        ],
+        [
+          "oakton",
+          19
+        ]
+      ],
+      "context": "The enrollment staff will guide students and help them understand which placement tests, if any, they need to take. Reading and writing test results are valid for three years, mathematics results are valid for two years. For more information about placement testing, see www.oakton.edu/academics/academic- services/testing-services. Bookstore Des Plaines campus, Room 1160, 847.635.1680 Skokie campus, Room A161, 847.635.1421 oakton.edu/life-at-oakton/bookstore The Bookstore is a one-stop shop to buy textbooks, notebooks, folders, calculators and other supplies. In addition, the store sells Oakton gear, such as sweatshirts, t-shirts, and hats, as well as gift items and snacks. Students at the Skokie campus may also pay tuition at the Bookstore. Participation in Seminars, Conferences organised by Institutions/Schools of the University, industry and other academic institutions. Participation in Summer and Final Placement work, such as: \u2022 Presentations in companies. \u2022 Students attending On Campus or Off Campus Company Pre-Placement talks / \u2022 Interviews / Group Discussions. The \u2018Digital Backpack\u201d is available in myOakton. Students need to agree to follow Oakton\u2019s acceptable use policy before using any G Suite applications. Google Workspace All students have access to Google Workspace through the Google card myOakton. Students need to agree to follow Oakton\u2019s acceptable use policy. Students not currently enrolled in classes will have their Google account designated inactive, including their Gmail account. Gmail Credit students are all given Oakton Gmail accounts. All official communication will be sent to a student\u2019s Oakton Gmail account. More information can be found in the section \u201dNetwork, Gmail and System Access\u201d above.",
+      "answer_key": [],
+      "meta": {
+        "top_score": 10.054,
+        "top_coverage": 0.345,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "dev-un-19",
+      "split": "dev",
+      "answerable": false,
+      "question": "How do I reset my hostel Wi-Fi password?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "\u2022 Research Assistance \u2022 Phone and laptop chargers \u2022 Calculators \u2022 Computers \u2022 Hotspots \u2022 Headphones \u2022 Intercampus and Interlibrary Loan Assistance \u2022 Scanner \u2022 Reservable Study Rooms (Des Plaines and Skokie) \u2022 Open Study Spaces with Wi-Fi \u2022 Printer \u2022 DVD Collection Viewing Station \u2022 White Boards Student Services",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          17
+        ],
+        [
+          "oakton",
+          19
+        ],
+        [
+          "oakton",
+          3
+        ],
+        [
+          "oakton",
+          18
+        ],
+        [
+          "gdgu",
+          111
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          17
+        ],
+        [
+          "oakton",
+          19
+        ],
+        [
+          "oakton",
+          3
+        ]
+      ],
+      "context": "\u2022 Research Assistance \u2022 Phone and laptop chargers \u2022 Calculators \u2022 Computers \u2022 Hotspots \u2022 Headphones \u2022 Intercampus and Interlibrary Loan Assistance \u2022 Scanner \u2022 Reservable Study Rooms (Des Plaines and Skokie) \u2022 Open Study Spaces with Wi-Fi \u2022 Printer \u2022 DVD Collection Viewing Station \u2022 White Boards Student Services Preferred Email Preferred email is either the non-Oakton email address provided on the online application (or set at a later date) or the Oakton email address. If a non-Oakton email is set as the preferred email, email to the user from Oakton will be sent to both the Gmail account and the preferred email account. Students not currently enrolled in classes will have their email designated inactive and their email account deleted after the start of each term. All official communication will be sent to a student\u2019s Oakton Gmail account. Wi-Fi Networking Wireless access is available in most public areas of the College and most parking lots. 13 Student Employee Program Position Levels Other Rules and Restrictions Learning Center............................................................. 13 Subject-Based Tutoring Writing Tutoring Academic Coaching Academic Success Workshops Testing Center ............................................................... 14 Placement Tests Bookstore ....................................................................... 14 Textbooks Textbook Return Policy The Library ..................................................................... ID/Library Card Research Assistance Library Academic Support and Technology Assistance Student Computing ...................................................... 16 Lab Locations Lab Access Network, Gmail and system access User Responsibilities General Policies Copyright Information Technology Services for Students .......17 Printing Digital Backpack Google Workspace Gmail Preferred Email Wi-Fi Networking Course Materials and Tools Cyber Caf\u00e9s ................................................................... 18 Wellness Center ............................................................ 18 Counseling Services Health Services Language Lab ................................................................",
+      "answer_key": [],
+      "meta": {
+        "top_score": 13.125,
+        "top_coverage": 0.422,
+        "ms": 1.0
+      }
+    },
+    {
+      "item_id": "dev-un-20",
+      "split": "dev",
+      "answerable": false,
+      "question": "What are the student visa requirements for studying in Australia?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "Campus closings also are available through: Website: oakton.edu Radio stations: WBBM/AM 780 and WGN/AM 720 Television stations: CBS (2), NBC (5), ABC (7), WGN (9) and FOX (32) Phone: 847.635.1600 (listen for the weather prompt) Social Media: Facebook and Instagram Any student who is unable to attend classes or participate in any examination, study or work requirement on a particular day, due to religious beliefs, shall be excused from any such examination, study or work requirement.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          5
+        ],
+        [
+          "oakton",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "gdgu",
+          42
+        ],
+        [
+          "gdgu",
+          66
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          5
+        ],
+        [
+          "oakton",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ]
+      ],
+      "context": "Campus closings also are available through: Website: oakton.edu Radio stations: WBBM/AM 780 and WGN/AM 720 Television stations: CBS (2), NBC (5), ABC (7), WGN (9) and FOX (32) Phone: 847.635.1600 (listen for the weather prompt) Social Media: Facebook and Instagram Any student who is unable to attend classes or participate in any examination, study or work requirement on a particular day, due to religious beliefs, shall be excused from any such examination, study or work requirement. Such student shall be provided with an opportunity to make up the missed examination, study or work requirement on a particular day; provided that the student notifies the faculty member or instructor well in advance of any anticipated absence or a pending conflict between a scheduled class and the religious observance, and provided that the make-up examination, study or work does not create an unreasonable burden upon the College. No fees of any kind shall be charged by Oakton College for making available to the student such an opportunity. No adverse or prejudicial effects shall result to any student availing themselves of the provisions of this paragraph. Furthermore, if a conflict is created as a result of an instructor moving an exam date, that instructor shall make an accommodation for the student(s) affected. Academic Standards Graduation requires a minimum grade point average of 2.0 in both the major and total program of study. Additional GPA requirements may be imposed for particular majors. The University reserves the right to dismiss at any time a student whose academic standing or progress is regarded as unsatisfactory.",
+      "answer_key": [],
+      "meta": {
+        "top_score": 8.337,
+        "top_coverage": 0.312,
+        "ms": 1.4
+      }
+    },
+    {
+      "item_id": "oak-tst-21",
+      "split": "test",
+      "answerable": true,
+      "question": "What does Oakton charge a student who wants to audit a course?",
+      "doc": "oakton",
+      "gold_page": 11,
+      "answer": "Students wishing to change from \u201ccredit\u201d to \u201caudit\u201d status must submit a Request to Audit Class(es) form to the Enrollment Center within the first four weeks of the semester (pro-rated for classes of less than 16 weeks in length). To receive credit for a course that has been audited, a student must repeat the course for credit.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          11
+        ],
+        [
+          "oakton",
+          11
+        ],
+        [
+          "oakton",
+          27
+        ],
+        [
+          "oakton",
+          11
+        ],
+        [
+          "gdgu",
+          64
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          11
+        ],
+        [
+          "oakton",
+          11
+        ],
+        [
+          "oakton",
+          27
+        ]
+      ],
+      "context": "Students wishing to change from \u201ccredit\u201d to \u201caudit\u201d status must submit a Request to Audit Class(es) form to the Enrollment Center within the first four weeks of the semester (pro-rated for classes of less than 16 weeks in length). The Request to Audit Class(es) form is available at oakton.edu/forms. Once a course is changed to audit status, it cannot be changed back to credit status later in the semester. To receive credit for a course that has been audited, a student must repeat the course for credit. The company must be fully operational and the employee must be employed and paid by the first day of the semester for which this tuition benefit is sought. The student must be a full-time employee (an average of 35 hours/week). Auditing a Course A student who wishes to audit a course is required to pay full tuition, course fees and an audit fee of $10 per credit hour for the course. The student will receive a grade of \u201cV\u201d for the course. Faculty members may elect to limit the extent of evaluation made available to the audit student. Audit Fee Students electing to audit a class will pay an audit fee to help offset lost revenue from state apportionment. Construction Fee Oakton\u2019s construction fee helps fund capital projects approved in the College\u2019s Master Plan such as the Lee Center for Science and Health Careers; remodeling Des Plaines classrooms; building the Student Center, and the Enrollment Center; installing WiFi throughout the campuses; and resurfacing parking lots. Student input played a major role in developing and supporting the five-year Master Plan for these projects. Course Fees Certain courses require additional fees noted in class schedules. These vary for each course.",
+      "answer_key": [
+        "10 per credit hour"
+      ],
+      "meta": {
+        "top_score": 11.882,
+        "top_coverage": 0.437,
+        "ms": 1.5
+      }
+    },
+    {
+      "item_id": "oak-tst-22",
+      "split": "test",
+      "answerable": true,
+      "question": "What term GPA makes an Oakton student a President's Scholar?",
+      "doc": "oakton",
+      "gold_page": 32,
+      "answer": "Term Honors Term honors are awarded to students who meet standards of academic progress at the end of both the fall and spring terms, and who meet the following criteria: For students enrolled in six or more credits at the 100 level or above. President\u2019s Scholars: term grade point average of 4.0 2.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          23
+        ],
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          31
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          23
+        ],
+        [
+          "oakton",
+          32
+        ]
+      ],
+      "context": "Term Honors Term honors are awarded to students who meet standards of academic progress at the end of both the fall and spring terms, and who meet the following criteria: For students enrolled in six or more credits at the 100 level or above. President\u2019s Scholars: term grade point average of 4.0 2. High Honors: term grade point average between 3.75 and 3.99 3. Honors students may take one or several honors courses (designated on the transcript as Honors courses) and also choose to pursue the Honors Scholar Designation, a further academic distinction on the transcript that requires 18 hours of Honors course work, including one Honors Core Seminar. To be automatically admitted to Oakton\u2019s Honors program: \u2022 Current Oakton students need a 3.5 GPA after at least 12 credit hours or a 3.25 GPA with a faculty recommendation. \u2022 Students who are transferring to Oakton from another college need a 3.5 GPA or above. Honors: term grade point average between 3.50 and 3.74 For students enrolled for one - five credits at the 100 level or above Commendation term grade point average of 3.50 - 4.00 Graduation Honors Students receive graduation honors when they receive an associate degree or certificate, and when their cumulative grade point average for all courses taken at Oakton meets the following criteria: 1. President\u2019s Scholars: cumulative grade point average of 4.0 2. High Honors: cumulative grade point average between 3.75 and 3.99 3. Honors: cumulative grade point average between 3.50 and 3.74 Course Repetitions Students may repeat courses previously taken an unlimited number of times, unless restricted.",
+      "answer_key": [
+        "4.0"
+      ],
+      "meta": {
+        "top_score": 13.171,
+        "top_coverage": 0.565,
+        "ms": 1.6
+      }
+    },
+    {
+      "item_id": "oak-tst-23",
+      "split": "test",
+      "answerable": true,
+      "question": "What term GPA range earns Honors at Oakton?",
+      "doc": "oakton",
+      "gold_page": 32,
+      "answer": "To be automatically admitted to Oakton\u2019s Honors program: \u2022 Current Oakton students need a 3.5 GPA after at least 12 credit hours or a 3.25 GPA with a faculty recommendation. \u2022 Students who are transferring to Oakton from another college need a 3.5 GPA or above.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          23
+        ],
+        [
+          "oakton",
+          23
+        ],
+        [
+          "oakton",
+          32
+        ],
+        [
+          "evansville",
+          6
+        ],
+        [
+          "oakton",
+          32
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          23
+        ],
+        [
+          "oakton",
+          23
+        ],
+        [
+          "oakton",
+          32
+        ]
+      ],
+      "context": "Honors students may take one or several honors courses (designated on the transcript as Honors courses) and also choose to pursue the Honors Scholar Designation, a further academic distinction on the transcript that requires 18 hours of Honors course work, including one Honors Core Seminar. To be automatically admitted to Oakton\u2019s Honors program: \u2022 Current Oakton students need a 3.5 GPA after at least 12 credit hours or a 3.25 GPA with a faculty recommendation. \u2022 Students who are transferring to Oakton from another college need a 3.5 GPA or above. \u2022 Students coming directly from high school need a 3.5 GPA, an ACT score of 25 or higher, or an SAT score of 1200 or higher. All students who are interested in the program but who do not currently meet these criteria are encouraged to request an interview with the coordinator. For more information on Honors at Oakton, contact Charles Townsend, the Honors program coordinator. Email honors@oakton.edu or visit oakton.edu/honors for more information or to apply online. TRIO Student Support Services The mission of TRIO Student Support Services is to provide comprehensive support empowering eligible students to overcome academic, economic and social barriers to their education. Term Honors Term honors are awarded to students who meet standards of academic progress at the end of both the fall and spring terms, and who meet the following criteria: For students enrolled in six or more credits at the 100 level or above. President\u2019s Scholars: term grade point average of 4.0 2. High Honors: term grade point average between 3.75 and 3.99 3.",
+      "answer_key": [
+        "3.50 and 3.74"
+      ],
+      "meta": {
+        "top_score": 15.2,
+        "top_coverage": 0.443,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "oak-tst-24",
+      "split": "test",
+      "answerable": true,
+      "question": "How many times can the Oakton Forgiveness Policy be used?",
+      "doc": "oakton",
+      "gold_page": 34,
+      "answer": "Selected Academic Policies Grades (developmental classes only) AS - Excellent BS - Good CS - Satisfactory DS - Minimal Passing FR/FS - Failure P - Successful Completion Indicators-Historic: O - Withdrawal (withdrawal from course after mid-term to the end of the 10th week of the regular term; not used after August 1996) R - Repeat (not used after August 1984) T - Successful Completion (not used after August 1988) X - Course Still in Progress (not used after August 1984) Z - Forgiveness (an \u201cF\u201d grade forgiven for satisfactory performance\u2014no penalty internal only; not used after August 2006)",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          11
+        ],
+        [
+          "oakton",
+          48
+        ],
+        [
+          "oakton",
+          25
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          11
+        ]
+      ],
+      "context": "Selected Academic Policies Grades (developmental classes only) AS - Excellent BS - Good CS - Satisfactory DS - Minimal Passing FR/FS - Failure P - Successful Completion Indicators-Historic: O - Withdrawal (withdrawal from course after mid-term to the end of the 10th week of the regular term; not used after August 1996) R - Repeat (not used after August 1984) T - Successful Completion (not used after August 1988) X - Course Still in Progress (not used after August 1984) Z - Forgiveness (an \u201cF\u201d grade forgiven for satisfactory performance\u2014no penalty internal only; not used after August 2006) 32 Credits earned at other colleges or universities cannot be applied to expunge an \u201cF\u201d grade. When an \u201cF\u201d, \u201cFR\u201d or \u201cFS\u201d grade is assigned as a result of academic dishonesty, the Forgiveness Policy will not apply. The Forgiveness Policy cannot be invoked before the necessary credits are earned. A student may have the Forgiveness Policy invoked only once, but can have multiple \u201cF\u201d grades expunged. When the Forgiveness Policy is applied, a student\u2019s cumulative grade point average (GPA) will be recalculated with \u201cF\u201d grades expunged from the calculation. Changes in tuition rates resulting from changes in the student\u2019s permanent address primarily will be made at the beginning of the semester/term following the change in residence. Contact Enrollment Services at 847.635.1700 or enrollmentcenter@oakton.edu for more information. Students may maintain different types of addresses. Permanent address: The permanent address is where the student lives most of the time and is used to determine residency. (See the Residency Policy in this handbook for more information.) Mailing address: A mailing address to designate where mail should be sent.",
+      "answer_key": [
+        "only once"
+      ],
+      "meta": {
+        "top_score": 12.003,
+        "top_coverage": 0.749,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "oak-tst-25",
+      "split": "test",
+      "answerable": true,
+      "question": "Does missing classes at Oakton count as withdrawing from them?",
+      "doc": "oakton",
+      "gold_page": 34,
+      "answer": "Students who officially drop a class or classes through the no refund drop period will not have the class or classes listed on their official transcript. Students who withdraw from a class after the no refund drop period ends, and within the withdrawal deadline, will have the class or classes, listed on their official transcript with a grade of \u201cW.\u201d See the Class Schedule and student\u2019s concise student schedule in myOakton for specific refund, drop and withdrawal dates.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          34
+        ],
+        [
+          "gdgu",
+          109
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          34
+        ],
+        [
+          "gdgu",
+          109
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "context": "Students who officially drop a class or classes through the no refund drop period will not have the class or classes listed on their official transcript. Students who withdraw from a class after the no refund drop period ends, and within the withdrawal deadline, will have the class or classes, listed on their official transcript with a grade of \u201cW.\u201d See the Class Schedule and student\u2019s concise student schedule in myOakton for specific refund, drop and withdrawal dates. The \u201cW\u201d indicator will appear on the official transcript, but will not be counted in the calculation of the grade point average or in determining academic status. In case of any physical fight or altercations in any part of the University campus including the playground or any other area of the University, the students involved shall be made to vacate the campus immediately by issuing an out pass until further proctorial inquiry. Obstruction of any kind in any inquiry by the Proctorial Board would be construed as an act of serious indiscipline, and there could be disciplinary action. During vacations all students are supposed to take all their belongings with them. Hostel authorities will not be held responsible for any loss or missing items. Credits earned by examination will be considered completed credits. Note: A grade of D is not considered a passing grade for graduate programs and is not counted as completed credit. All credit hours for which a student registers at UE, those transfer credits that count toward the UE degree, and credit hours earned by examination are included in attempted credits. Grades of I or W will count as hours attempted, but not completed. If incompletes are later completed, they will be reflected when progress is checked, or sooner, at the student\u2019s request.",
+      "answer_key": [
+        "does not constitute withdrawal"
+      ],
+      "meta": {
+        "top_score": 11.996,
+        "top_coverage": 0.527,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "gd-tst-26",
+      "split": "test",
+      "answerable": true,
+      "question": "How long does GD Goenka keep a student's caution fee refundable after they leave?",
+      "doc": "gdgu",
+      "gold_page": 93,
+      "answer": "Such students will be asked to leave the Institution and the Hostel (wherever applicable) If any such student still wants to pay fees and continue in the programme, it will be permissible under the provisions of re- admission as given in University regulations. CAUTION FEE Caution fee is refundable within 3 financial years after leaving university else it would be forfeited.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          93
+        ],
+        [
+          "gdgu",
+          94
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          94
+        ],
+        [
+          "gdgu",
+          111
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          93
+        ],
+        [
+          "gdgu",
+          94
+        ],
+        [
+          "gdgu",
+          6
+        ]
+      ],
+      "context": "Such students will be asked to leave the Institution and the Hostel (wherever applicable) If any such student still wants to pay fees and continue in the programme, it will be permissible under the provisions of re- admission as given in University regulations. CAUTION FEE Caution fee is refundable within 3 financial years after leaving university else it would be forfeited. ACADEMIC WITHDRAWAL REFUND GUIDELINES If a student withdraws admission after confirming their seat, the following charges will be forfeited, and the remaining amount will be refunded: 1. Withdrawal before the orientation date : \u2022 Application Fee \u2022 Admission Fee 2. d) After the generation of the second-semester fee bill, a mid- term withdrawal will be considered, and the security deposit will be non-refundable. e) The Security Deposit is refundable after successful completion of program within three financial years; otherwise, it will be forfeited. Page | 6 ABOUT GD GOENKA UNIVERSITY The GD Goenka Group has made a name for itself in the field of education. Over a period of time, the various educational entities of the group have converged into a fully functional corporate academy. Resources at GD Goenka University have been continuously upgraded to optimize opportunities for the students. Our students are groomed in a truly inter-disciplinary environment where in they develop integrative skills through interaction with students from engineering, social sciences, management and other study streams.",
+      "answer_key": [
+        "3 financial years"
+      ],
+      "meta": {
+        "top_score": 24.621,
+        "top_coverage": 0.603,
+        "ms": 1.7
+      }
+    },
+    {
+      "item_id": "gd-tst-27",
+      "split": "test",
+      "answerable": true,
+      "question": "What late fee does GD Goenka charge per day after the fee deadline?",
+      "doc": "gdgu",
+      "gold_page": 93,
+      "answer": "Late Proof of Residency District residency must be proven before the deadline published in the class schedule, or a late fee is charged. Registration Fee A registration fee is charged each term/session.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          27
+        ],
+        [
+          "oakton",
+          25
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          45
+        ],
+        [
+          "gdgu",
+          114
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          27
+        ],
+        [
+          "oakton",
+          25
+        ],
+        [
+          "gdgu",
+          6
+        ]
+      ],
+      "context": "Late Proof of Residency District residency must be proven before the deadline published in the class schedule, or a late fee is charged. Registration Fee A registration fee is charged each term/session. It is refunded if the student withdraws from all courses during the first week of the term. Re-registration Fee Any student dropped for nonpayment who then requests to be re-registered for the same semester, must pay this fee. Returned Check A service fee is assessed for any check returned by the bank. Student Activities Fee All registered students pay an activity fee based on semester hours of enrollment. Students who submit proof of residency after the semester/term deadline are charged a late submission fee. In-District Students Students whose legal residence is within the boundaries of Community College District 535 for at least 30 days immediately prior to the beginning of the term they are attending, will be classified as in-district students and will be so identified for the purpose of state funding. Attending classes for 30 days is not sufficient to meet the residency requirement. Page | 6 ABOUT GD GOENKA UNIVERSITY The GD Goenka Group has made a name for itself in the field of education. Over a period of time, the various educational entities of the group have converged into a fully functional corporate academy. Resources at GD Goenka University have been continuously upgraded to optimize opportunities for the students. Our students are groomed in a truly inter-disciplinary environment where in they develop integrative skills through interaction with students from engineering, social sciences, management and other study streams.",
+      "answer_key": [
+        "500"
+      ],
+      "meta": {
+        "top_score": 15.467,
+        "top_coverage": 0.419,
+        "ms": 1.4
+      }
+    },
+    {
+      "item_id": "gd-tst-28",
+      "split": "test",
+      "answerable": true,
+      "question": "What happens to a GD Goenka student whose fees are unpaid 30 days after the deadline?",
+      "doc": "gdgu",
+      "gold_page": 93,
+      "answer": "Penalties Violators will be required to pay the appropriate fine within 30 calendar days after the violation has been issued or adjudicated. The following penalties will be applicable after 30 calendar days have expired.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          53
+        ],
+        [
+          "oakton",
+          25
+        ],
+        [
+          "gdgu",
+          95
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          93
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          53
+        ],
+        [
+          "oakton",
+          25
+        ],
+        [
+          "gdgu",
+          95
+        ]
+      ],
+      "context": "A warning may be issued for the first offense. \u2022 Noncompliant students may be referred for disciplinary actions by the appropriate administrative office. \u2022 Noncompliant College employees may be referred to their respective supervisor. Penalties Violators will be required to pay the appropriate fine within 30 calendar days after the violation has been issued or adjudicated. The following penalties will be applicable after 30 calendar days have expired. Students: Grade reports, transcripts, and registration will be withheld. College employees: The amount of the unpaid smoking citation fines will be deducted from the individual\u2019s payroll check. Students who submit proof of residency after the semester/term deadline are charged a late submission fee. In-District Students Students whose legal residence is within the boundaries of Community College District 535 for at least 30 days immediately prior to the beginning of the term they are attending, will be classified as in-district students and will be so identified for the purpose of state funding. Attending classes for 30 days is not sufficient to meet the residency requirement. Any student wanting to pay the fees after 30 days from the last date of fee payment and continue the programme will be required to submit an application giving reasons for delay in depositing the fee, duly countersigned by the Parents/Guardian and duly recommended by the Head of the School/Dean for consideration of the Admission Committee. If the re-admission is approved by the Admission Committee, the recommendations will be sent to Vice Chancellor for approval. After the approval of Vice Chancellor, the decision will be communicated to the student.",
+      "answer_key": [
+        "struck off"
+      ],
+      "meta": {
+        "top_score": 16.189,
+        "top_coverage": 0.406,
+        "ms": 1.7
+      }
+    },
+    {
+      "item_id": "gd-tst-29",
+      "split": "test",
+      "answerable": true,
+      "question": "What happens if a GD Goenka student writes their name inside the answer book?",
+      "doc": "gdgu",
+      "gold_page": 56,
+      "answer": "He/ She should not ask for continuation sheet until all the pages in the main answer book are exhausted. He/ She should not write his/her name or put any identification mark or special marks inside his answer book/continuation sheets.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          6
+        ],
+        [
+          "gdgu",
+          73
+        ],
+        [
+          "gdgu",
+          55
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          6
+        ]
+      ],
+      "context": "He/ She should not ask for continuation sheet until all the pages in the main answer book are exhausted. He/ She will not be permitted to leave the examination hall before half the time allotted to the question paper is over and without handing over the answer book to the Invigilator. He/ She should not write his/her name or put any identification mark or special marks inside his answer book/continuation sheets. If s/he does so, it will be considered as unfair means. He/ She will not be allowed to take eatables/refreshments into the examination rooms during the examination hours. Writing anything in the answer book (except the details given on cover page of the answer book) before distribution of question paper is strictly prohibited. Write on both sides of the answer book only. Writing answers or anything else on the question papers or on the foot-rules, scales, cardboard, desk and other instruments (except where the use of the same is permitted during the examination) is strictly prohibited. Page | 6 ABOUT GD GOENKA UNIVERSITY The GD Goenka Group has made a name for itself in the field of education. Over a period of time, the various educational entities of the group have converged into a fully functional corporate academy. Resources at GD Goenka University have been continuously upgraded to optimize opportunities for the students. Our students are groomed in a truly inter-disciplinary environment where in they develop integrative skills through interaction with students from engineering, social sciences, management and other study streams.",
+      "answer_key": [
+        "identification mark"
+      ],
+      "meta": {
+        "top_score": 18.419,
+        "top_coverage": 0.493,
+        "ms": 1.6
+      }
+    },
+    {
+      "item_id": "gd-tst-30",
+      "split": "test",
+      "answerable": true,
+      "question": "When must a GD Goenka student tie up the answer book before the exam ends?",
+      "doc": "gdgu",
+      "gold_page": 56,
+      "answer": "He/ She can use last page of the answer book for rough work which should be crossed after completion. He/ She should properly tie up his/her answer book, continuation sheet, graph paper, map or any other response sheet at least 15 minutes before concluding the examination and handing it over to the Invigilator.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "gdgu",
+          69
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "gdgu",
+          55
+        ],
+        [
+          "gdgu",
+          55
+        ]
+      ],
+      "context": "He/ She can use last page of the answer book for rough work which should be crossed after completion. He/ She should not forget to mention the number of continuation sheets used in the space provided on the cover page of the answer book. He/ She should not tear out or fold the page(s) of the answer book/continuation sheet or any other response sheet. S/he should not leave any page blank unnecessarily. He/ She should properly tie up his/her answer book, continuation sheet, graph paper, map or any other response sheet at least 15 minutes before concluding the examination and handing it over to the Invigilator. Writing anything in the answer book (except the details given on cover page of the answer book) before distribution of question paper is strictly prohibited. Write on both sides of the answer book only. Writing answers or anything else on the question papers or on the foot-rules, scales, cardboard, desk and other instruments (except where the use of the same is permitted during the examination) is strictly prohibited. Instructions printed on cover page of the Answer Book should be read carefully and made sure that it contains number of pages, including the title page printed on the answer book. If any discrepancy is noticed, the student should get the answer book replaced before writing on it. He/ She must read the question paper carefully and ensure that s/he has received the relevant question paper. In case s/he finds that the question paper is not related to his/her course, or there is any misprint, s/he should make a request to the Invigilator to replace the question paper 12.",
+      "answer_key": [
+        "15 minutes"
+      ],
+      "meta": {
+        "top_score": 22.08,
+        "top_coverage": 0.539,
+        "ms": 1.8
+      }
+    },
+    {
+      "item_id": "ev-tst-31",
+      "split": "test",
+      "answerable": true,
+      "question": "Can an Evansville instructor schedule a final exam before the published date?",
+      "doc": "evansville",
+      "gold_page": 15,
+      "answer": "If more than two exams are scheduled on the same day according to the registrar\u2019s final exam schedule, the instructor of the course with the highest course number must make a rescheduling accommodation. To request rescheduling, the student must contact their instructor(s) within two weeks after the revised final exam schedule is published.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "oakton",
+          33
+        ],
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          13
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "oakton",
+          33
+        ]
+      ],
+      "context": "No student shall be required to take more than two final exams per day. If more than two exams are scheduled on the same day according to the registrar\u2019s final exam schedule, the instructor of the course with the highest course number must make a rescheduling accommodation. If more than one exam must be rescheduled, the instructor for the second highest course number must also make an accommodation. To request rescheduling, the student must contact their instructor(s) within two weeks after the revised final exam schedule is published. Return to Table of Contents Academic and Financial 15 Final Examinations The final examination period is specified in a schedule published by the registrar. No final examinations may be administered prior to the dates published without prior approval of the department chair and/or academic dean and the executive vice president for academic affairs. Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the Dean of students will consult with the executive vice president for academic affairs regarding the request. Normally, incomplete grade requests should be made after the final withdrawal date for the class (detailed withdrawal dates are listed on the student\u2019s concise student schedule). Incomplete Grade Process 1. The student or instructor may initiate a discussion about an incomplete grade if coursework is incomplete due to unavoidable or uncontrollable circumstances. The student must have made significant progress towards the completion of the course at the time of the request. If the instructor agrees that the student is eligible for an incomplete the instructor and student jointly complete the Incomplete Grade Agreement Form (Sections 1 & 2).* 2.",
+      "answer_key": [
+        "prior approval"
+      ],
+      "meta": {
+        "top_score": 25.273,
+        "top_coverage": 0.65,
+        "ms": 1.4
+      }
+    },
+    {
+      "item_id": "ev-tst-32",
+      "split": "test",
+      "answerable": true,
+      "question": "When is an Evansville student placed on academic probation?",
+      "doc": "evansville",
+      "gold_page": 16,
+      "answer": "The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          16
+        ],
+        [
+          "evansville",
+          20
+        ],
+        [
+          "evansville",
+          2
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          16
+        ]
+      ],
+      "context": "The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation. Students in this category will be limited in one or more of the following ways: the number of hours for which they may enroll; specific courses for which they may enroll; and/or enrollment only after meeting with an academic advisor. Dean\u2019s List To merit the honor of being placed on the Dean\u2019s List each semester, a student must have: \u25fc carried a full academic load of 12 hours or more, excluding pass/fail courses; and \u25fc earned a grade point average of 3.5 or above. Academic Good Standing Academic good standing refers to the normal academic progress of students who are not on probation or on academic dismissal. Return to Table of Contents Academic and Financial 16 Academic Probation Only students whose scholastic averages are maintained at or above good standing will be permitted to continue in the University. Students will be placed on academic probation when they fail to maintain minimum satisfactory academic progress, which requires cumulative grade point averages as described above. Dismissal Students who fail to remove probationary status for two consecutive semesters (exclusive of summer terms) may be automatically dismissed from the University. The University reserves the right to dismiss a student not making satisfactory progress toward a degree at the end of any semester in which minimum academic standards are not met.",
+      "answer_key": [
+        "academic probation"
+      ],
+      "meta": {
+        "top_score": 12.251,
+        "top_coverage": 0.709,
+        "ms": 1.5
+      }
+    },
+    {
+      "item_id": "ev-tst-33",
+      "split": "test",
+      "answerable": true,
+      "question": "What maximum time frame does Evansville allow for finishing a degree?",
+      "doc": "evansville",
+      "gold_page": 19,
+      "answer": "Second undergraduate degree students will have the previous degree\u2019s accepted credit hours applied toward the student\u2019s current degree and used in the 150% maximum time frame calculation.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "gdgu",
+          38
+        ],
+        [
+          "gdgu",
+          38
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "gdgu",
+          38
+        ]
+      ],
+      "context": "Second undergraduate degree students will have the previous degree\u2019s accepted credit hours applied toward the student\u2019s current degree and used in the 150% maximum time frame calculation. This time frame is defined as 150% of the scheduled length of the program. For example, students pursuing a bachelor\u2019s degree in an academic program requiring 120 credit hours may attempt up to 180 credit hours (150% of 120 is 180 hours). Students pursuing an associate degree requiring 72 credits may attempt up to 108 credit hours (150% of 72 is 108 hours). For transfer students, the number of transfer credit hours accepted at the point of admission to UE will be used to calculate the student\u2019s remaining eligibility for the 150% maximum time frame calculation. These students are allowed to re-enter within a period of three years and complete the degree program within the maximum period of seven years. Post Graduate programs - The maximum permissible period for completing a program up to two academic years shall be n+1 year (two semesters) 5. Curricular Components of the Programmes Outcome -Based Education (OBE) Implementation",
+      "answer_key": [
+        "150%"
+      ],
+      "meta": {
+        "top_score": 18.752,
+        "top_coverage": 0.481,
+        "ms": 1.2
+      }
+    },
+    {
+      "item_id": "ev-tst-34",
+      "split": "test",
+      "answerable": true,
+      "question": "How many credit hours may a student attempt for a 120-credit bachelor's degree at Evansville?",
+      "doc": "evansville",
+      "gold_page": 19,
+      "answer": "For example, students pursuing a bachelor\u2019s degree in an academic program requiring 120 credit hours may attempt up to 180 credit hours (150% of 120 is 180 hours). Students pursuing an associate degree requiring 72 credits may attempt up to 108 credit hours (150% of 72 is 108 hours).",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "gdgu",
+          43
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "context": "This time frame is defined as 150% of the scheduled length of the program. For example, students pursuing a bachelor\u2019s degree in an academic program requiring 120 credit hours may attempt up to 180 credit hours (150% of 120 is 180 hours). Students pursuing an associate degree requiring 72 credits may attempt up to 108 credit hours (150% of 72 is 108 hours). For transfer students, the number of transfer credit hours accepted at the point of admission to UE will be used to calculate the student\u2019s remaining eligibility for the 150% maximum time frame calculation. Transfer credits that apply to a student\u2019s UE degree are included in both the credits attempted and the credits earned when calculating the completion percentage. Credits received for remedial courses or for courses that are not applicable to the student\u2019s UE degree are not included in either credits attempted or earned. Courses that are retaken to improve a grade are counted in attempted hours each time the course is taken, but only once toward the credit hours earned in the completion rate. Students may retake a class for which they have previously received a grade of F as many times as it takes to successfully complete the class. Credits earned by examination will be considered completed credits. Note: A grade of D is not considered a passing grade for graduate programs and is not counted as completed credit. All credit hours for which a student registers at UE, those transfer credits that count toward the UE degree, and credit hours earned by examination are included in attempted credits. Grades of I or W will count as hours attempted, but not completed. If incompletes are later completed, they will be reflected when progress is checked, or sooner, at the student\u2019s request.",
+      "answer_key": [
+        "180 credit hours"
+      ],
+      "meta": {
+        "top_score": 30.153,
+        "top_coverage": 0.848,
+        "ms": 1.6
+      }
+    },
+    {
+      "item_id": "ev-tst-35",
+      "split": "test",
+      "answerable": true,
+      "question": "What does full renewal of Evansville financial aid require of where a student lives?",
+      "doc": "evansville",
+      "gold_page": 21,
+      "answer": "Students who live in ANY type of UE- approved housing are considered \u201con-campus\u201d for the purposes of renewing their full financial aid. Detailed information can be found on the Student Financial Services website at www.evansville.edu/student- financial- services/scholarships-renewal-housing-policy.cfm.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          18
+        ],
+        [
+          "evansville",
+          3
+        ],
+        [
+          "evansville",
+          20
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          18
+        ]
+      ],
+      "context": "Students who live in ANY type of UE- approved housing are considered \u201con-campus\u201d for the purposes of renewing their full financial aid. UE-approved housing includes residence halls, University apartments, houses, townhouses, and University-managed and University-approved Greek houses. Choice of meal plan, or lack thereof, does not affect financial aid. Students who have been awarded any UE Housing Scholarship and choose to move out of UE-approved housing will no longer be eligible for this award. Detailed information can be found on the Student Financial Services website at www.evansville.edu/student- financial- services/scholarships-renewal-housing-policy.cfm. Return to Table of Contents Academic and Financial 21 Students may request a review of their record following any semester. If the SAP standards are met at the time of review, financial aid eligibility may be regained for subsequent semesters of enrollment that year. On-campus Residency Requirement for Full Renewal of UE Financial Aid For many students, the full renewal of UE financial aid (scholarships or grants) requires continued residency in UE-approved housing, even after satisfying their on-campus Residency Requirement. Refer to the Office of Residence Life section of this handbook or their website to view residency requirements and exemption criteria. Return to Table of Contents Academic and Financial 18 Financial Aid Philosophy The University of Evansville is eager to see that students have the opportunity to obtain an education which will enable them to maximize their abilities and to be of the greatest service to society. It strives to adhere to a consistent and equitable approach in the awarding of student financial aid. Many students rely on financial aid to help with college costs, and more than 90 percent of the University\u2019s full-time students receive some type of financial assistance.",
+      "answer_key": [
+        "ue approved housing"
+      ],
+      "meta": {
+        "top_score": 22.578,
+        "top_coverage": 0.838,
+        "ms": 1.6
+      }
+    },
+    {
+      "item_id": "tst-un-36",
+      "split": "test",
+      "answerable": false,
+      "question": "What time does the campus shuttle bus leave for the railway station?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "Campus closings also are available through: Website: oakton.edu Radio stations: WBBM/AM 780 and WGN/AM 720 Television stations: CBS (2), NBC (5), ABC (7), WGN (9) and FOX (32) Phone: 847.635.1600 (listen for the weather prompt) Social Media: Facebook and Instagram Any student who is unable to attend classes or participate in any examination, study or work requirement on a particular day, due to religious beliefs, shall be excused from any such examination, study or work requirement.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          5
+        ],
+        [
+          "evansville",
+          17
+        ],
+        [
+          "oakton",
+          17
+        ],
+        [
+          "gdgu",
+          56
+        ],
+        [
+          "oakton",
+          37
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          5
+        ],
+        [
+          "evansville",
+          17
+        ],
+        [
+          "oakton",
+          17
+        ]
+      ],
+      "context": "Campus closings also are available through: Website: oakton.edu Radio stations: WBBM/AM 780 and WGN/AM 720 Television stations: CBS (2), NBC (5), ABC (7), WGN (9) and FOX (32) Phone: 847.635.1600 (listen for the weather prompt) Social Media: Facebook and Instagram Any student who is unable to attend classes or participate in any examination, study or work requirement on a particular day, due to religious beliefs, shall be excused from any such examination, study or work requirement. Return to Table of Contents Academic and Financial 17 \u25fc Give you information and advice about academic options, programs, and careers, but leave the final decision to you. \u25fc Refer you to other campus services when appropriate, such as the Offices of Counseling and Disability Services, Student Financial Services, Career Development, or Academic Services. Changing Majors Students officially change their majors through the Academic Services office. A change of major form is filled out by the student requesting a change in major, addition of a major, or addition or deletion of a minor. \u2022 Research Assistance \u2022 Phone and laptop chargers \u2022 Calculators \u2022 Computers \u2022 Hotspots \u2022 Headphones \u2022 Intercampus and Interlibrary Loan Assistance \u2022 Scanner \u2022 Reservable Study Rooms (Des Plaines and Skokie) \u2022 Open Study Spaces with Wi-Fi \u2022 Printer \u2022 DVD Collection Viewing Station \u2022 White Boards Student Services",
+      "answer_key": [],
+      "meta": {
+        "top_score": 9.395,
+        "top_coverage": 0.197,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "tst-un-37",
+      "split": "test",
+      "answerable": false,
+      "question": "How much does a student parking permit cost?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "\u2022 Requests for special parking privileges, based on physical or medical reasons, must be authorized by the Health Services personnel and are valid for a two-week period only, with one renewal permit allowed. \u2022 No vehicle is permitted to be parked overnight on campus grounds without prior authorization from the Police Department.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          51
+        ],
+        [
+          "oakton",
+          40
+        ],
+        [
+          "oakton",
+          52
+        ],
+        [
+          "oakton",
+          51
+        ],
+        [
+          "oakton",
+          51
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          51
+        ],
+        [
+          "oakton",
+          40
+        ],
+        [
+          "oakton",
+          52
+        ]
+      ],
+      "context": "\u2022 Requests for special parking privileges, based on physical or medical reasons, must be authorized by the Health Services personnel and are valid for a two-week period only, with one renewal permit allowed. \u2022 No vehicle is permitted to be parked overnight on campus grounds without prior authorization from the Police Department. \u2022 Illegally parked or abandoned vehicles may be towed away at the owner\u2019s expense in accordance with the ordinance of the City of Des Plaines or Village of Skokie. Student Health and Safety Procedures 1. Acquired immune deficiency syndrome (AIDS) 2. Arboviruses (including WNV) 3. Creutzfeldt-Jakob Disease 7. Ehrlichiosis and Anaplasmosis 10. Human immunodeficiency virus (HIV) infection 15. In cases involving more than one responding student, the conduct officer or the chair of the hearing panel may, with discretion, permit the meetings/hearings concerning each student to be conducted separately. The complainant and the responding student have the right to be assisted by any advisor/support person they choose, at their own expense. The advisor/support person may be an attorney, for which the student will bear the costs or expenses associated with hiring an attorney. The complainant and/or the responding student is responsible for presenting their own case and; therefore, advisors/support persons are not permitted to speak or participate directly, in any conduct meeting/hearing. 50 Parking Areas All vehicles will be parked in the appropriate parking areas. Parking areas will be designated by the College administration which will include the following classifications: \u2022 Visitors \u2022 Reserved \u2022 Handicapped \u2022 Motorcycles \u2022 Students \u2022 Bicycles \u2022 Faculty/Staff/Administrators V. PARKING AND TRAFFIC VIOLATIONS Parking and traffic violators will be required to pay fines as established below: \u2022 Parking in areas other than the appropriate (i.e., faculty/staff/administrator) parking area will be subject to a $10 fine(s) for each violation. \u2022 Parking in fire lanes ($50) and handicapped space ($250) will be subject to a fine for each violation.",
+      "answer_key": [],
+      "meta": {
+        "top_score": 10.155,
+        "top_coverage": 0.696,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "tst-un-38",
+      "split": "test",
+      "answerable": false,
+      "question": "What is the monthly fee for the campus gym membership?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "In order to facilitate the SEE, the University charges one-time nominal fee of 2000/- rupees from students. This fee will give the student a membership of the various techno-cultural and sporting clubs under the BSA and NSS and free access to participation in activities conducted for all round development of students.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "gdgu",
+          114
+        ],
+        [
+          "oakton",
+          8
+        ],
+        [
+          "gdgu",
+          95
+        ],
+        [
+          "oakton",
+          7
+        ],
+        [
+          "gdgu",
+          71
+        ]
+      ],
+      "citations": [
+        [
+          "gdgu",
+          114
+        ],
+        [
+          "oakton",
+          8
+        ],
+        [
+          "gdgu",
+          95
+        ]
+      ],
+      "context": "In order to facilitate the SEE, the University charges one-time nominal fee of 2000/- rupees from students. This fee will give the student a membership of the various techno-cultural and sporting clubs under the BSA and NSS and free access to participation in activities conducted for all round development of students. Fitness Center Located at the Des Plaines campus, Room 1156, the Fitness Center offers classes and memberships. Course selections include Physical Fitness I and II, Weight Training and Fitness Center. Take courses in any order and complete your workouts at any time during operating hours. Fitness Center memberships are free for students. Memberships are available on an annual or semester basis for community members. Register at the Alliance for Lifelong Learning Office in Room 1420 at the Des Plaines campus. The center features Torque Cybex, Octane, Free Motion and Precor equipment and a functional turf area. On re-admission, a student will be required to pay the prescribed readmission fee (amount equal to the admission fee paid at the time of admission in first year) in addition to all other dues. Such re-admissions will however, be permissible upto maximum eight weeks from the registration date of the semester. After the lapse of two months, any such request will not be entertained.",
+      "answer_key": [],
+      "meta": {
+        "top_score": 10.793,
+        "top_coverage": 0.372,
+        "ms": 1.1
+      }
+    },
+    {
+      "item_id": "tst-un-39",
+      "split": "test",
+      "answerable": false,
+      "question": "Does the college accept cryptocurrency for tuition payments?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "24 Payment Policy Due Dates Payment deadlines appear in the Schedule of Classes and at oakton.edu/paying-for-college/payment-options.php. Credit Cards Oakton College accepts debit cards, Visa, MasterCard, and Discover for payment of tuition, fees, and other purchases.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          25
+        ],
+        [
+          "oakton",
+          24
+        ],
+        [
+          "oakton",
+          26
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          25
+        ]
+      ],
+      "context": "24 Payment Policy Due Dates Payment deadlines appear in the Schedule of Classes and at oakton.edu/paying-for-college/payment-options.php. Payments not received by the due date may result in a student being dropped from all courses. If full payment is not received and a student drops class(es) or is dropped by the College, the student\u2019s obligation for the outstanding bill remains. Students who re-register after being dropped for non-payment will be charged a re-registration fee. Credit Cards Oakton College accepts debit cards, Visa, MasterCard, and Discover for payment of tuition, fees, and other purchases. Credit card payments may be assessed a convenience fee. Questions may be directed to the Cashier\u2019s Office. EZ Pay Tuition Payment Plan To help students meet their educational expenses, Oakton offers a tuition payment plan. This is not a loan; there is no credit check, no interest or finance charges, and no debt is accrued. The cost for this convenient payment plan is a nonrefundable fee of $25 per semester. Tuition and fees can be paid in any of the following ways: \u2022 Automated bank payment (ACH): payments are electronically deducted from a checking or savings account. \u2022 Credit card/debit cards (Visa, MasterCard and Discover accepted). For details and to enroll, visit myOakton. All financial aid recipients must enroll in the Financial Aid EZ Pay payment plan. 23 Residency Policy Proof of Residency The following will govern the determination of residency of a student, for tuition and to validate residency for the purpose of state funding and/or grants: The College requires students to show evidence, as reasonably as may be required, to demonstrate where they live and intend to maintain a true and permanent home. The Enrollment Center needs such evidence by the date designated for each semester or term. Visit oakton.edu/paying-for-college/proof-of-residency.php for a list of accepted documents. Students who do not present proof of residency or other evidence entitling them to in-district tuition by the deadline, are charged out-of-district tuition for that term.",
+      "answer_key": [],
+      "meta": {
+        "top_score": 14.884,
+        "top_coverage": 0.614,
+        "ms": 1.3
+      }
+    },
+    {
+      "item_id": "tst-un-40",
+      "split": "test",
+      "answerable": false,
+      "question": "How much will the bookstore pay for buying back a used textbook?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "Textbooks New and used books are available. Bring your class schedule to purchase textbooks at the campus where your classes meet.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          16
+        ],
+        [
+          "oakton",
+          16
+        ],
+        [
+          "oakton",
+          3
+        ],
+        [
+          "oakton",
+          18
+        ],
+        [
+          "oakton",
+          31
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          16
+        ],
+        [
+          "oakton",
+          16
+        ],
+        [
+          "oakton",
+          3
+        ]
+      ],
+      "context": "Textbooks New and used books are available. Bring your class schedule to purchase textbooks at the campus where your classes meet. Bookstore shelves are organized alphabetically by class and section number (e.g. Note: Different course sections may require different books. Shop early most textbooks are available one week before classes begin. Textbook Return Policy 1. A receipt is required for exchanges/refunds. All sales are final after the first two weeks of a 16-week semester. For classes less than 16 weeks in duration, the return period is one week from the date of purchase. All sales are final after the first day of class. The enrollment staff will guide students and help them understand which placement tests, if any, they need to take. Reading and writing test results are valid for three years, mathematics results are valid for two years. For more information about placement testing, see www.oakton.edu/academics/academic- services/testing-services. Bookstore Des Plaines campus, Room 1160, 847.635.1680 Skokie campus, Room A161, 847.635.1421 oakton.edu/life-at-oakton/bookstore The Bookstore is a one-stop shop to buy textbooks, notebooks, folders, calculators and other supplies. In addition, the store sells Oakton gear, such as sweatshirts, t-shirts, and hats, as well as gift items and snacks. Students at the Skokie campus may also pay tuition at the Bookstore. 13 Student Employee Program Position Levels Other Rules and Restrictions Learning Center............................................................. 13 Subject-Based Tutoring Writing Tutoring Academic Coaching Academic Success Workshops Testing Center ............................................................... 14 Placement Tests Bookstore ....................................................................... 14 Textbooks Textbook Return Policy The Library ..................................................................... ID/Library Card Research Assistance Library Academic Support and Technology Assistance Student Computing ...................................................... 16 Lab Locations Lab Access Network, Gmail and system access User Responsibilities General Policies Copyright Information Technology Services for Students .......17 Printing Digital Backpack Google Workspace Gmail Preferred Email Wi-Fi Networking Course Materials and Tools Cyber Caf\u00e9s ................................................................... 18 Wellness Center ............................................................ 18 Counseling Services Health Services Language Lab ................................................................",
+      "answer_key": [],
+      "meta": {
+        "top_score": 16.688,
+        "top_coverage": 0.472,
+        "ms": 1.2
+      }
+    }
+  ]
+}

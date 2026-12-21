@@ -1,0 +1,1187 @@
+{
+  "system": "policyfinder-http",
+  "description": "Campus Policy Finder service, RETRIEVAL_MODE=bm25, port 8077",
+  "k": 5,
+  "summaries": {
+    "dev": {
+      "n_total": 20,
+      "n_answerable": 15,
+      "n_unanswerable": 5,
+      "page_hit@1": 0.26666666666666666,
+      "mrr@1": 0.26666666666666666,
+      "page_hit@3": 0.4,
+      "mrr@3": 0.3333333333333333,
+      "page_hit@5": 0.4,
+      "mrr@5": 0.3333333333333333,
+      "answered_rate": 0.4,
+      "strict_accuracy": 0.26666666666666666,
+      "strict_accuracy_when_answered": 0.6666666666666666,
+      "partial_accuracy": 0.26666666666666666,
+      "faithfulness": 1.0,
+      "false_refusal_rate": 0.6,
+      "correct_refusal_rate": 0.8,
+      "false_answer_rate": 0.2,
+      "end_to_end": 0.4
+    },
+    "test": {
+      "n_total": 20,
+      "n_answerable": 15,
+      "n_unanswerable": 5,
+      "page_hit@1": 0.13333333333333333,
+      "mrr@1": 0.13333333333333333,
+      "page_hit@3": 0.26666666666666666,
+      "mrr@3": 0.18888888888888886,
+      "page_hit@5": 0.26666666666666666,
+      "mrr@5": 0.18888888888888886,
+      "answered_rate": 0.26666666666666666,
+      "strict_accuracy": 0.2,
+      "strict_accuracy_when_answered": 0.75,
+      "partial_accuracy": 0.2,
+      "faithfulness": 0.9655172413793103,
+      "false_refusal_rate": 0.7333333333333333,
+      "correct_refusal_rate": 0.6,
+      "false_answer_rate": 0.4,
+      "end_to_end": 0.3
+    },
+    "all": {
+      "n_total": 40,
+      "n_answerable": 30,
+      "n_unanswerable": 10,
+      "page_hit@1": 0.2,
+      "mrr@1": 0.2,
+      "page_hit@3": 0.3333333333333333,
+      "mrr@3": 0.2611111111111111,
+      "page_hit@5": 0.3333333333333333,
+      "mrr@5": 0.2611111111111111,
+      "answered_rate": 0.3333333333333333,
+      "strict_accuracy": 0.23333333333333334,
+      "strict_accuracy_when_answered": 0.7,
+      "partial_accuracy": 0.23333333333333334,
+      "faithfulness": 0.9862068965517242,
+      "false_refusal_rate": 0.6666666666666666,
+      "correct_refusal_rate": 0.7,
+      "false_answer_rate": 0.3,
+      "end_to_end": 0.35
+    }
+  },
+  "records": [
+    {
+      "item_id": "oak-dev-01",
+      "split": "dev",
+      "answerable": true,
+      "question": "What GPA puts a student in good standing at Oakton College?",
+      "doc": "oakton",
+      "gold_page": 31,
+      "answer": "Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          6
+        ],
+        [
+          "evansville",
+          15
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          6
+        ],
+        [
+          "evansville",
+          15
+        ]
+      ],
+      "context": "The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation. Students in this category will be limited in one or more of the following ways: the number of hours for which they may enroll; specific courses for which they may enroll; and/or enrollment only after meeting w The recommended load limits: Up to 1.99 GPA: 16 hours maximum 2.0 to 2.99 GPA: 18 hours maximum 3.0 to 4.00 GPA: 20 hours maximum Fall/spring Overload: Students in good standing wishing to take 21 hours or more or students on academic probation wishing to exceed 18 hours must petition the academic deans of their majors for approval and have the support of their academic advisors in doing so. Cumulative grade point averages required for good standing: Hours of Credit GPA Less than 30 1.6 30 to 59.9 1.9 Progress Toward Degree All students enrolled for credit are expected to make regular and satisfactory progress toward completion of a degree in a reasonable time. Students using financial aid are required to meet the standards for academic progress. Expectations 1. All students must maintain scholastic averages that place them at or above good academic standing (see above). 2. Full-time students (i.e., any student enrolled in 12 or more hours in one semester) are expected to accumula",
+      "answer_key": [
+        "2.0"
+      ],
+      "meta": {
+        "confidence": 0.74,
+        "ms": 3.8
+      }
+    },
+    {
+      "item_id": "oak-dev-02",
+      "split": "dev",
+      "answerable": true,
+      "question": "How does Oakton define plagiarism?",
+      "doc": "oakton",
+      "gold_page": 36,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "work of another"
+      ],
+      "meta": {
+        "confidence": 0.44,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "oak-dev-03",
+      "split": "dev",
+      "answerable": true,
+      "question": "What happens to an Oakton student whose GPA falls below 2.0 at the end of a term?",
+      "doc": "oakton",
+      "gold_page": 31,
+      "answer": "30 Academic Suspension A student who has two consecutive terms* with an end of term and cumulative GPA below a 2.0 will be placed on academic suspension.These students will be suspended from the College for one full term (fall, spring or summer). Before the term students are eligible to return from suspension, they will receive communication from academicstatus@ oakton.edu with detailed instructions for re-enrollment, including scheduling a required meeting with an academic advisor.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          31
+        ],
+        [
+          "oakton",
+          32
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          32
+        ],
+        [
+          "oakton",
+          31
+        ],
+        [
+          "oakton",
+          32
+        ]
+      ],
+      "context": "30 Academic Suspension A student who has two consecutive terms* with an end of term and cumulative GPA below a 2.0 will be placed on academic suspension.These students will be suspended from the College for one full term (fall, spring or summer). Before the term students are eligible to return from suspension, they will receive communication from academicstatus@ oakton.edu with detailed instructions for re-enrollment, including scheduling a required meeting with an academic advisor. Students re-enrolling after serving their suspension may also have limits on the number of credit hours or speci The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation. Students in this category will be limited in one or more of the following ways: the number of hours for which they may enroll; specific courses for which they may enroll; and/or enrollment only after meeting w Note: Students requesting to re-enroll before their suspension period has been served may appeal. Instructions for appeals are contained in the Request Form for Early Re-Enrollment (Appeals). *Consecutive terms are those in which a student is enrolled, whether or not there were intervening terms in which the student was not enrolled. Academic Dismissal Students who have returned to the College after one term of academic suspension and who attain an end of term and cumulative GPA below a 2.0 will be placed on academic dismissal. These students will be dismissed from the College for a period of ",
+      "answer_key": [
+        "academic probation"
+      ],
+      "meta": {
+        "confidence": 0.76,
+        "ms": 2.9
+      }
+    },
+    {
+      "item_id": "oak-dev-04",
+      "split": "dev",
+      "answerable": true,
+      "question": "How does a student withdraw from a class at Oakton?",
+      "doc": "oakton",
+      "gold_page": 34,
+      "answer": "Students who withdraw within the first week of class will receive a 100 percent refund. \u2022 Students who withdraw within the second week of class (next Thursday through Wednesday in fall or Tuesday through Monday in spring) will receive a 60 percent refund.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          7
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          7
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          34
+        ]
+      ],
+      "context": "Students who withdraw within the first week of class will receive a 100 percent refund. \u2022 Students who withdraw within the second week of class (next Thursday through Wednesday in fall or Tuesday through Monday in spring) will receive a 60 percent refund. \u2022 Students who withdraw within the third week of class (next Thursday through Wednesday in fall or Tuesday through Monday in spring) will receive a 40 percent refund. \u2022 Students who withdraw within the fourth week of class (next Thursday through Wednesday in fall or Tuesday through Monday in spring) will receive a 20 percent refund. \u2022 After f If this new GPA is 2.0 or above, and the student has met all other degree requirements, the student will be eligible for graduation. An indicator of \u201cFZ\u201d will be placed on the official transcript indicating that an \u201cF\u201d grade has been forgiven. Withdrawal from Classes The student is responsible for notifying the College when dropping or withdrawing from a class or classes. A student can withdraw through myOakton or in person at the Enrollment Center. Failure to attend class or to pay tuition and fees does not constitute withdrawal. Failure to drop a course within the refund period will result i Students who officially drop a class or classes through the no refund drop period will not have the class or classes listed on their official transcript. Students who withdraw from a class after the no refund drop period ends, and within the withdrawal deadline, will have the class or classes, listed on their official transcript with a grade of \u201cW.\u201d See the Class Schedule and student\u2019s concise student schedule in myOakton for specific refund, drop and withdrawal dates. The \u201cW\u201d indicator will appear on the official transcript, but will not be counted in the calculation of the grade point averag",
+      "answer_key": [
+        "myoakton"
+      ],
+      "meta": {
+        "confidence": 0.8,
+        "ms": 2.5
+      }
+    },
+    {
+      "item_id": "oak-dev-05",
+      "split": "dev",
+      "answerable": true,
+      "question": "Does Oakton have a college-wide class attendance requirement?",
+      "doc": "oakton",
+      "gold_page": 31,
+      "answer": "29 Attendance Policy Oakton does not set College-wide requirements on class attendance. Individual instructors; however, may stipulate class attendance requirements consistent with the objectives of their courses.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "gdgu",
+          49
+        ],
+        [
+          "evansville",
+          4
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "gdgu",
+          49
+        ],
+        [
+          "evansville",
+          4
+        ]
+      ],
+      "context": "29 Attendance Policy Oakton does not set College-wide requirements on class attendance. Individual instructors; however, may stipulate class attendance requirements consistent with the objectives of their courses. Students are responsible for meeting the requirements of courses, including those governing attendance. Students who are not in attendance for a course may be dropped by the instructor at the end of the first week of the class or at the midterm. Grade Reporting System Faculty members are responsible, in accordance with course requirements, and through a fair, professional application However, for programme under the purview of PCI/NCTE/BCI/ICAR/HSPC/INC/RCI etc. the attendance requirement shall be as per their respective regulations. 4. A student with less than 75% of attendance in the lectures, seminars and practicals, separately in each course in a semester, shall be detained from appearing in the examinations of the relevant course(s). However, respective schools may implement the attendance criteria for mid-semester tests/class tests. 5. Class Attendance The University expects regular class attendance by all students and places the responsibility to fulfill this expectation on the student. Students are considered sufficiently mature to appreciate the necessity of regular and punctual attendance, to accept this personal responsibility, and to accept the consequences of failure to attend. An instructor or academic unit may make attendance mandatory in particular courses. Each instructor is expected to maintain an attendance policy in keeping with the nature of the course and may consider it in evaluating performance in their cou",
+      "answer_key": [
+        "does not set"
+      ],
+      "meta": {
+        "confidence": 1.0,
+        "ms": 2.4
+      }
+    },
+    {
+      "item_id": "gd-dev-06",
+      "split": "dev",
+      "answerable": true,
+      "question": "What is the minimum attendance needed to sit the end semester exams at GD Goenka University?",
+      "doc": "gdgu",
+      "gold_page": 49,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "75"
+      ],
+      "meta": {
+        "confidence": 0.45,
+        "ms": 2.4
+      }
+    },
+    {
+      "item_id": "gd-dev-07",
+      "split": "dev",
+      "answerable": true,
+      "question": "Can a student carry a mobile phone into the examination hall at GD Goenka?",
+      "doc": "gdgu",
+      "gold_page": 54,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "mobile phone"
+      ],
+      "meta": {
+        "confidence": 0.51,
+        "ms": 2.3
+      }
+    },
+    {
+      "item_id": "gd-dev-08",
+      "split": "dev",
+      "answerable": true,
+      "question": "How early must a GD Goenka student report to the examination centre?",
+      "doc": "gdgu",
+      "gold_page": 54,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "15 minutes"
+      ],
+      "meta": {
+        "confidence": 0.46,
+        "ms": 2.3
+      }
+    },
+    {
+      "item_id": "gd-dev-09",
+      "split": "dev",
+      "answerable": true,
+      "question": "How late can a GD Goenka student arrive before the invigilator may refuse admission to the exam hall?",
+      "doc": "gdgu",
+      "gold_page": 54,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "30 minutes"
+      ],
+      "meta": {
+        "confidence": 0.37,
+        "ms": 2.5
+      }
+    },
+    {
+      "item_id": "gd-dev-10",
+      "split": "dev",
+      "answerable": true,
+      "question": "When may a GD Goenka student leave the examination hall?",
+      "doc": "gdgu",
+      "gold_page": 56,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "half the time"
+      ],
+      "meta": {
+        "confidence": 0.62,
+        "ms": 2.2
+      }
+    },
+    {
+      "item_id": "ev-dev-11",
+      "split": "dev",
+      "answerable": true,
+      "question": "How many hours per semester make an undergraduate student full-time at the University of Evansville?",
+      "doc": "evansville",
+      "gold_page": 6,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "12 to 18"
+      ],
+      "meta": {
+        "confidence": 0.62,
+        "ms": 2.5
+      }
+    },
+    {
+      "item_id": "ev-dev-12",
+      "split": "dev",
+      "answerable": true,
+      "question": "What share of attempted credit hours must an Evansville student complete to keep financial aid?",
+      "doc": "evansville",
+      "gold_page": 19,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "67 percent"
+      ],
+      "meta": {
+        "confidence": 0.46,
+        "ms": 2.4
+      }
+    },
+    {
+      "item_id": "ev-dev-13",
+      "split": "dev",
+      "answerable": true,
+      "question": "Are excused absences granted during the final exam period at Evansville?",
+      "doc": "evansville",
+      "gold_page": 5,
+      "answer": "Requests During Final Exams: \u25fc Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the dean of students will consult with the executive vice president for academic affairs regarding the request.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          4
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          5
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          4
+        ]
+      ],
+      "context": "Return to Table of Contents Academic and Financial 5 conferences and programs may also be granted at the request of faculty and advisors by the Office of Academic Affairs. Requests During Final Exams: \u25fc Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the dean of students will consult with the executive vice president for academic affairs regarding the request. Return to Table of Contents Academic and Financial 15 Final Examinations The final examination period is specified in a schedule published by the registrar. No final examinations may be administered prior to the dates published without prior approval of the department chair and/or academic dean and the executive vice president for academic affairs. Official excused absences are not granted during the period of final exams. In extreme cases where an excused absence may be warranted during the final exam period, the Dean of students will consult with the executive vice president f or academic af The grade of a student may not be lowered in any class due to official excused absences, including those issued by the Dean of Students or Academic Affairs. \u25fc Non-academic events and programs: Official excused absences for official University of Evansville events and programs that are non-academic may be granted at the request of faculty, administrators, and staff by the Dean of Students Office. \u25fc Academic conferences and programs: Official excused absences for students attending official academic",
+      "answer_key": [
+        "not granted"
+      ],
+      "meta": {
+        "confidence": 0.85,
+        "ms": 2.2
+      }
+    },
+    {
+      "item_id": "ev-dev-14",
+      "split": "dev",
+      "answerable": true,
+      "question": "What finance charge does the Evansville two-payment plan carry?",
+      "doc": "evansville",
+      "gold_page": 13,
+      "answer": "As a general rule, payment may be made in full or under a two -payment plan. The two -payment plan carries a 1.5 percent -per-month finance charge calculated on the month-end outstanding balance.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          13
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "evansville",
+          9
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          13
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "evansville",
+          9
+        ]
+      ],
+      "context": "Return to Table of Contents Academic and Financial 13 Payment Policy A schedule is published annually listing registration, billing, and payment dates. As a general rule, payment may be made in full or under a two -payment plan. The two -payment plan carries a 1.5 percent -per-month finance charge calculated on the month-end outstanding balance. (Copies are available upon request.) Responsibility of Charges Students are responsible for all institutional charges. If any payment is not made when due, the entire balance, including accrued interest, shall, at the discretion of the University of Ev EZ Pay Tuition Payment Plan To help students meet their educational expenses, Oakton offers a tuition payment plan. This is not a loan; there is no credit check, no interest or finance charges, and no debt is accrued. The cost for this convenient payment plan is a nonrefundable fee of $25 per semester. Tuition and fees can be paid in any of the following ways: \u2022 Automated bank payment (ACH): payments are electronically deducted from a checking or savings account. \u2022 Credit card/debit cards (Visa, MasterCard and Discover accepted). For details and to enroll, visit myOakton. All financial aid rec Student debt, resulting from the tuition assistance program refund calculation outlined above, will be eligible for a 12-month equal installment payment plan to satisfy the adjusted balance. Chapter 31 and 33- Post/911 GI Bill\u00ae Benefits: The University of Evansville will permit any covered individual to attend and participate in the course of education during the period beginning on the date on which the individual provides to the educational institution a certificate of eligibility for the entitlement to educational assistance.",
+      "answer_key": [
+        "1.5 percent"
+      ],
+      "meta": {
+        "confidence": 1.0,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "ev-dev-15",
+      "split": "dev",
+      "answerable": true,
+      "question": "What happens to institutional charges if an Evansville student drops a course after the first day?",
+      "doc": "evansville",
+      "gold_page": 8,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "no refunds"
+      ],
+      "meta": {
+        "confidence": 0.47,
+        "ms": 2.7
+      }
+    },
+    {
+      "item_id": "dev-un-16",
+      "split": "dev",
+      "answerable": false,
+      "question": "What is the price of a vegetarian thali in the campus cafeteria?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "Any person who is the victim of a crime, observes suspicious activity on campus, has safety concerns, or information related to a police matter, should immediately contact Oakton\u2019s Police Department. Cafeterias Des Plaines campus hours*: Monday - Thursday, 8 a.m.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          22
+        ],
+        [
+          "oakton",
+          52
+        ],
+        [
+          "oakton",
+          3
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          22
+        ],
+        [
+          "oakton",
+          52
+        ],
+        [
+          "oakton",
+          3
+        ]
+      ],
+      "context": "Any person who is the victim of a crime, observes suspicious activity on campus, has safety concerns, or information related to a police matter, should immediately contact Oakton\u2019s Police Department. Cafeterias Des Plaines campus hours*: Monday - Thursday, 8 a.m. - 6:30 p.m.; Friday, 7:30 a.m. - 2 p.m. Closed on Saturday and Sunday. Skokie campus hours*: Monday - Thursday, 8 a.m. - 2 p.m., when regular classes are in session. Closed on Friday, Saturday and Sunday. *Hours are subject to change. Food service at both campuses offers hot entrees, grilled items, salads, soups, sandwiches, beverages Beverage Consumption Policy Consumption of beverages shall be limited to the cafeteria, offices, lounges, and areas adjacent to vending machines. Smoke-Free Campus Policy Effective July 1, 2015, the College will comply with the Smoke Free Campus Act (110 ILCS 64) that prohibits smoking on College property, including in all indoor and outdoor space and in all College-owned vehicles. Definition: \u201cSmoking\u201d means the lighting or burning of any type of cigar, cigarette, electronic cigarette, pipe or any other smoking equipment, whether filled with tobacco or any other type of material. Littering of 19 Services and Tutoring Lab Usage Police and Emergency Management........................ 20 Cafeteria ......................................................................... 20 Student Lounges........................................................... 20 Student Life Lounge at Skokie Special Programs Honors at Oakton ......................................................... 21 TRIO Student Support Services ................................. 21 Web Services of myOakton ............................. 22 Announcements Alert!Oakton Degree Audit Personal Information Student Services Selected Admi",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.71,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "dev-un-17",
+      "split": "dev",
+      "answerable": false,
+      "question": "Which team won the inter-college football championship last season?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.21,
+        "ms": 2.0
+      }
+    },
+    {
+      "item_id": "dev-un-18",
+      "split": "dev",
+      "answerable": false,
+      "question": "What stipend does the Google campus placement internship pay?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.35,
+        "ms": 1.9
+      }
+    },
+    {
+      "item_id": "dev-un-19",
+      "split": "dev",
+      "answerable": false,
+      "question": "How do I reset my hostel Wi-Fi password?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.42,
+        "ms": 1.7
+      }
+    },
+    {
+      "item_id": "dev-un-20",
+      "split": "dev",
+      "answerable": false,
+      "question": "What are the student visa requirements for studying in Australia?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.47,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "oak-tst-21",
+      "split": "test",
+      "answerable": true,
+      "question": "What does Oakton charge a student who wants to audit a course?",
+      "doc": "oakton",
+      "gold_page": 11,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "10 per credit hour"
+      ],
+      "meta": {
+        "confidence": 0.43,
+        "ms": 2.3
+      }
+    },
+    {
+      "item_id": "oak-tst-22",
+      "split": "test",
+      "answerable": true,
+      "question": "What term GPA makes an Oakton student a President's Scholar?",
+      "doc": "oakton",
+      "gold_page": 32,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "4.0"
+      ],
+      "meta": {
+        "confidence": 0.56,
+        "ms": 2.2
+      }
+    },
+    {
+      "item_id": "oak-tst-23",
+      "split": "test",
+      "answerable": true,
+      "question": "What term GPA range earns Honors at Oakton?",
+      "doc": "oakton",
+      "gold_page": 32,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "3.50 and 3.74"
+      ],
+      "meta": {
+        "confidence": 0.44,
+        "ms": 2.0
+      }
+    },
+    {
+      "item_id": "oak-tst-24",
+      "split": "test",
+      "answerable": true,
+      "question": "How many times can the Oakton Forgiveness Policy be used?",
+      "doc": "oakton",
+      "gold_page": 34,
+      "answer": "Selected Academic Policies Grades (developmental classes only) AS - Excellent BS - Good CS - Satisfactory DS - Minimal Passing FR/FS - Failure P - Successful Completion Indicators-Historic: O - Withdrawal (withdrawal from course after mid-term to the end of the 10th week of the regular term; not used after August 1996) R - Repeat (not used after August 1984) T - Successful Completion (not used after August 1988) X - Course Still in Progr ess (not used after August 1984) Z - Forgiveness (an \u201cF\u201d grade forgiven for satisfactory performance\u2014no penalty internal only; not used after August 2006)",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          11
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "oakton",
+          34
+        ],
+        [
+          "oakton",
+          11
+        ]
+      ],
+      "context": "Selected Academic Policies Grades (developmental classes only) AS - Excellent BS - Good CS - Satisfactory DS - Minimal Passing FR/FS - Failure P - Successful Completion Indicators-Historic: O - Withdrawal (withdrawal from course after mid-term to the end of the 10th week of the regular term; not used after August 1996) R - Repeat (not used after August 1984) T - Successful Completion (not used after August 1988) X - Course Still in Progr ess (not used after August 1984) Z - Forgiveness (an \u201cF\u201d grade forgiven for satisfactory performance\u2014no penalty internal only; not used after August 2006) 32 Credits earned at other colleges or universities cannot be applied to expunge an \u201cF\u201d grade. When an \u201cF\u201d, \u201cFR\u201d or \u201cFS\u201d grade is assigned as a result of academic dishonesty, the Forgiveness Policy will not apply. The Forgiveness Policy cannot be invoked before the necessary credits are earned. A student may have the Forgiveness Policy invoked only once, but can have multiple \u201cF\u201d grades expunged. When the Forgiveness Policy is applied, a student\u2019s cumulative grade point average (GPA) will be recalculated with \u201cF\u201d grades expunged from the calculation. Changes in tuition rates resulting from changes in the student\u2019s permanent address primarily will be made at the beginning of the semester/term following the change in residence. Contact Enrollment Services at 847.635.1700 or enrollmentcenter@oakton.edu for more information. Students may maintain different types of addresses. Permanent address: The permanent address is where the student lives most of the time and is used to determine residency. (See the Residency Policy in this handbook for more information.) Mailing address: A mailing address to designate where mail should be sent.",
+      "answer_key": [
+        "only once"
+      ],
+      "meta": {
+        "confidence": 0.75,
+        "ms": 2.2
+      }
+    },
+    {
+      "item_id": "oak-tst-25",
+      "split": "test",
+      "answerable": true,
+      "question": "Does missing classes at Oakton count as withdrawing from them?",
+      "doc": "oakton",
+      "gold_page": 34,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "does not constitute withdrawal"
+      ],
+      "meta": {
+        "confidence": 0.52,
+        "ms": 2.0
+      }
+    },
+    {
+      "item_id": "gd-tst-26",
+      "split": "test",
+      "answerable": true,
+      "question": "How long does GD Goenka keep a student's caution fee refundable after they leave?",
+      "doc": "gdgu",
+      "gold_page": 93,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "3 financial years"
+      ],
+      "meta": {
+        "confidence": 0.61,
+        "ms": 2.5
+      }
+    },
+    {
+      "item_id": "gd-tst-27",
+      "split": "test",
+      "answerable": true,
+      "question": "What late fee does GD Goenka charge per day after the fee deadline?",
+      "doc": "gdgu",
+      "gold_page": 93,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "500"
+      ],
+      "meta": {
+        "confidence": 0.42,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "gd-tst-28",
+      "split": "test",
+      "answerable": true,
+      "question": "What happens to a GD Goenka student whose fees are unpaid 30 days after the deadline?",
+      "doc": "gdgu",
+      "gold_page": 93,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "struck off"
+      ],
+      "meta": {
+        "confidence": 0.41,
+        "ms": 2.4
+      }
+    },
+    {
+      "item_id": "gd-tst-29",
+      "split": "test",
+      "answerable": true,
+      "question": "What happens if a GD Goenka student writes their name inside the answer book?",
+      "doc": "gdgu",
+      "gold_page": 56,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "identification mark"
+      ],
+      "meta": {
+        "confidence": 0.5,
+        "ms": 2.3
+      }
+    },
+    {
+      "item_id": "gd-tst-30",
+      "split": "test",
+      "answerable": true,
+      "question": "When must a GD Goenka student tie up the answer book before the exam ends?",
+      "doc": "gdgu",
+      "gold_page": 56,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "15 minutes"
+      ],
+      "meta": {
+        "confidence": 0.54,
+        "ms": 2.4
+      }
+    },
+    {
+      "item_id": "ev-tst-31",
+      "split": "test",
+      "answerable": true,
+      "question": "Can an Evansville instructor schedule a final exam before the published date?",
+      "doc": "evansville",
+      "gold_page": 15,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "prior approval"
+      ],
+      "meta": {
+        "confidence": 0.65,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "ev-tst-32",
+      "split": "test",
+      "answerable": true,
+      "question": "When is an Evansville student placed on academic probation?",
+      "doc": "evansville",
+      "gold_page": 16,
+      "answer": "The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          16
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          31
+        ],
+        [
+          "evansville",
+          15
+        ],
+        [
+          "evansville",
+          16
+        ]
+      ],
+      "context": "The Standards of Academic Progress will apply after a student has attempted 9 credit hours (including developmental courses). Categories of Standards: Good Standing Students who attain a minimum GPA of 2.0 at the end of each term and cumulatively are in good standing. Academic Probation Students who attain an end of term or cumulative GPA below a 2.0 will be placed on academic probation. Students in this category will be limited in one or more of the following ways: the number of hours for which they may enroll; specific courses for which they may enroll; and/or enrollment only after meeting w Dean\u2019s List To merit the honor of being placed on the Dean\u2019s List each semester, a student must have: \u25fc carried a full academic load of 12 hours or more, excluding pass/fail courses; and \u25fc earned a grade point average of 3.5 or above. Academic Good Standing Academic good standing refers to the normal academic progress of students who are not on probation or on academic dismissal. Return to Table of Contents Academic and Financial 16 Academic Probation Only students whose scholastic averages are maintained at or above good standing will be permitted to continue in the University. Students will be placed on academic probation when they fail to maintain minimum satisfactory academic progress, which requires cumulative grade point averages as described above. Dismissal Students who fail to remove probationary status for two consecutive semesters (exclusive of summer terms) may be automatically dismissed from the University. The University reserves the right to dismiss a st",
+      "answer_key": [
+        "academic probation"
+      ],
+      "meta": {
+        "confidence": 0.71,
+        "ms": 2.4
+      }
+    },
+    {
+      "item_id": "ev-tst-33",
+      "split": "test",
+      "answerable": true,
+      "question": "What maximum time frame does Evansville allow for finishing a degree?",
+      "doc": "evansville",
+      "gold_page": 19,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [
+        "150%"
+      ],
+      "meta": {
+        "confidence": 0.48,
+        "ms": 2.0
+      }
+    },
+    {
+      "item_id": "ev-tst-34",
+      "split": "test",
+      "answerable": true,
+      "question": "How many credit hours may a student attempt for a 120-credit bachelor's degree at Evansville?",
+      "doc": "evansville",
+      "gold_page": 19,
+      "answer": "For example, students pursuing a bachelor\u2019s degree in an academic program requiring 120 credit hours may attempt up to 180 credit hours (150% of 120 is 180 hours). Students pursuing an associate degree requiring 72 credits may attempt up to 108 credit hours (150% of 72 is 108 hours).",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ],
+        [
+          "evansville",
+          19
+        ]
+      ],
+      "context": "This time frame is defined as 150% of the scheduled length of the program. For example, students pursuing a bachelor\u2019s degree in an academic program requiring 120 credit hours may attempt up to 180 credit hours (150% of 120 is 180 hours). Students pursuing an associate degree requiring 72 credits may attempt up to 108 credit hours (150% of 72 is 108 hours). For transfer students, the number of transfer credit hours accepted at the point of admission to UE will be used to calculate the student\u2019s remaining eligibility for the 150% maximum time frame calculation. Credits earned by examination will be considered completed credits. Note: A grade of D is not considered a passing grade for graduate programs and is not counted as completed credit. Attempted Credits. All credit hours for which a student registers at UE, those transfer credits that count toward the UE degree, and credit hours earned by examination are included in attempted credits. Grades of I or W will count as hours attempted, but not completed. If in completes are later completed, they will be reflected when progress is checked, or sooner, at the student\u2019s request. Transfer Credits. Transfer credits that apply to a student\u2019s UE degree are included in both the credits attempted and the credits earned when calculating the completion percentage. Credits received for remedial courses or for courses that are not applicable to the student\u2019s UE degree are not included in either credits attempted or earned. Repeated Courses. Courses that are retaken to improve a grade are counted in attempted hours each time the course is taken, but only once toward the credit hours earned in the completion rate. Students may retake a class for which they have previously received a grade of F as ",
+      "answer_key": [
+        "180 credit hours"
+      ],
+      "meta": {
+        "confidence": 0.85,
+        "ms": 2.6
+      }
+    },
+    {
+      "item_id": "ev-tst-35",
+      "split": "test",
+      "answerable": true,
+      "question": "What does full renewal of Evansville financial aid require of where a student lives?",
+      "doc": "evansville",
+      "gold_page": 21,
+      "answer": "Students who live in ANY type of UE - approved housing are considered \u201con -campus\u201d for the purposes of renewing their full financial aid. Detailed information can be found on the Student Financial Services website at www.evansville.edu/studentfinancial- services/scholarships-renewal-housing-policy.cfm.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          18
+        ]
+      ],
+      "citations": [
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          21
+        ],
+        [
+          "evansville",
+          18
+        ]
+      ],
+      "context": "Students who live in ANY type of UE - approved housing are considered \u201con -campus\u201d for the purposes of renewing their full financial aid. UE -approved housing includes residence halls, Universi ty apartments, houses, townhouses, and University -managed and University -approved Greek houses. Choice of meal plan, or lack thereof, does not affect financial aid. Students who have been awarded any UE Housing Scholarship and choose to move out of UE-approved housing will no longer be eligible for this award. Detailed information can be found on the Student Financial Services website at www.evansvill Return to Table of Contents Academic and Financial 21 Students may request a review of their record following any semester. If the SAP standards are met at the time of review, financial aid eligibility may be regained for subsequent semesters of enrollment that year. On-campus Residency Requirement for Full Renewal of UE Financial Aid For many students, the full renewal of UE financial aid (scholarships or grants) requires continued residency in UE-approved housing, even after satisfying their on -campus Residency Requirement. Refer to the Office of Residence Life section of this handbook or t Return to Table of Contents Academic and Financial 18 Financial Aid Philosophy The University of Evansville is eager to see that students have the opportunity to obtain an education which will enable them to maximize their abilities and to be of the greatest service to society. It strives to adhere to a consistent and equitable approach in the awarding of student financial aid. Many students rely on financial aid to help with college costs, and more than 90 percent of the University\u2019s full-time students receive some type of financial assistance.",
+      "answer_key": [
+        "ue approved housing"
+      ],
+      "meta": {
+        "confidence": 0.84,
+        "ms": 2.5
+      }
+    },
+    {
+      "item_id": "tst-un-36",
+      "split": "test",
+      "answerable": false,
+      "question": "What time does the campus shuttle bus leave for the railway station?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.43,
+        "ms": 2.1
+      }
+    },
+    {
+      "item_id": "tst-un-37",
+      "split": "test",
+      "answerable": false,
+      "question": "How much does a student parking permit cost?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "Parking Regulations \u2022 No vehicle is permitted to park or stand on the roadways or driveways of the parking areas at any time. \u2022 Requests for special parking privileges, based on physical or medical reasons, must be authorized by the Health Services personnel and are valid for a two-week period only, with one renewal permit allowed.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          51
+        ],
+        [
+          "oakton",
+          40
+        ],
+        [
+          "oakton",
+          52
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          51
+        ],
+        [
+          "oakton",
+          40
+        ],
+        [
+          "oakton",
+          52
+        ]
+      ],
+      "context": "Parking Regulations \u2022 No vehicle is permitted to park or stand on the roadways or driveways of the parking areas at any time. \u2022 In emergencies, vehicles will be moved to the nearest shoulder of the roadway. \u2022 Parking in a visitor, handicapped, reserved or restricted area or space, without authorization will constitute a violation. \u2022 Requests for special parking privileges, based on physical or medical reasons, must be authorized by the Health Services personnel and are valid for a two-week period only, with one renewal permit allowed. \u2022 No vehicle is permitted to be parked overnight on campus  In cases involving more than one responding student, the conduct officer or the chair of the hearing panel may, with discretion, permit the meetings/hearings concerning each student to be conducted separately. d. The complainant and the responding student have the right to be assisted by any advisor/support person they choose, at their own expense. The advisor/support person may be an attorney, for which the student will bear the costs or expenses associated with hiring an attorney. The complainant and/or the responding student is responsible for presenting their own case and; therefore, advis 50 Parking Areas All vehicles will be parked in the appropriate parking areas. Parking areas will be designated by the College administration which will include the following classifications: \u2022 Visitors \u2022 Reserved \u2022 Handicapped \u2022 Motorcycles \u2022 Students \u2022 Bicycles \u2022 Faculty/Staff/Administrators V .",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.68,
+        "ms": 2.2
+      }
+    },
+    {
+      "item_id": "tst-un-38",
+      "split": "test",
+      "answerable": false,
+      "question": "What is the monthly fee for the campus gym membership?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.47,
+        "ms": 1.9
+      }
+    },
+    {
+      "item_id": "tst-un-39",
+      "split": "test",
+      "answerable": false,
+      "question": "Does the college accept cryptocurrency for tuition payments?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "24 Payment Policy Due Dates Payment deadlines appear in the Schedule of Classes and at oakton.edu/paying-for-college/payment-options.php. Credit Cards Oakton College accepts debit cards, Visa, MasterCard, and Discover for payment of tuition, fees, and other purchases.",
+      "abstained": false,
+      "retrieved": [
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          25
+        ]
+      ],
+      "citations": [
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          26
+        ],
+        [
+          "oakton",
+          25
+        ]
+      ],
+      "context": "24 Payment Policy Due Dates Payment deadlines appear in the Schedule of Classes and at oakton.edu/paying-for-college/payment-options.php. Payments not received by the due date may result in a student being dropped from all courses. If full payment is not received and a student drops class(es) or is dropped by the College, the student\u2019s obligation for the outstanding bill remains. Students who re-register after being dropped for non-payment will be charged a re-registration fee. Credit Cards Oakton College accepts debit cards, Visa, MasterCard, and Discover for payment of tuition, fees, and oth EZ Pay Tuition Payment Plan To help students meet their educational expenses, Oakton offers a tuition payment plan. This is not a loan; there is no credit check, no interest or finance charges, and no debt is accrued. The cost for this convenient payment plan is a nonrefundable fee of $25 per semester. Tuition and fees can be paid in any of the following ways: \u2022 Automated bank payment (ACH): payments are electronically deducted from a checking or savings account. \u2022 Credit card/debit cards (Visa, MasterCard and Discover accepted). For details and to enroll, visit myOakton. All financial aid rec 23 Residency Policy Proof of Residency The following will govern the determination of residency of a student, for tuition and to validate residency for the purpose of state funding and/or grants: The College requires students to show evidence, as reasonably as may be required, to demonstrate where they live and intend to maintain a true and permanent home. The Enrollment Center needs such evidence by the date designated for each semester or term. Visit oakton.edu/paying-for-college/proof-of-residency.php for a list of accepted documents. Students who do not present proof of residency or other ",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.92,
+        "ms": 2.2
+      }
+    },
+    {
+      "item_id": "tst-un-40",
+      "split": "test",
+      "answerable": false,
+      "question": "How much will the bookstore pay for buying back a used textbook?",
+      "doc": null,
+      "gold_page": null,
+      "answer": "I couldn't find this in the documents.",
+      "abstained": true,
+      "retrieved": [],
+      "citations": [],
+      "context": "",
+      "answer_key": [],
+      "meta": {
+        "confidence": 0.6,
+        "ms": 1.9
+      }
+    }
+  ]
+}

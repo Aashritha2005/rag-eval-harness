@@ -1,0 +1,4 @@
+# The harness itself needs only the Python standard library.
+# pytest is for the test suite; pypdf is only needed to rebuild the corpus.
+pytest>=8
+pypdf>=5      # optional: python scripts/build_corpus.py
